@@ -333,7 +333,7 @@ footer{padding:26px 0 36px;text-align:center;color:var(--ink2);font-size:15px}
         <h2 class="kl-title" id="kl-title">Kaikkea ei tarvitse <em>muistaa itse.</em></h2>
         <p class="kl-text">Hammaslääkäriajat, uimakoulu, joululahjat ja loppunut maito. Klaratissa koko perhe näkee saman listan ja saman kalenterin – ja jokainen saa omat muistutuksensa. Sano vain, mitä pitää tehdä, niin sovellus hoitaa loput.</p>
         <ul class="kl-list">
-          <li><b>Sano se, niin se on tehty.</b> ”Hae joulukinkku perjantaina” muuttuu tehtäväksi, jolla on päivä ja tekijä.</li>
+          <li><b>Sano se, niin se on tehty.</b> ”Hae joulukuusi perjantaina” muuttuu tehtäväksi, jolla on päivä ja tekijä.</li>
           <li><b>Kaikki tietävät, kuka tekee mitä.</b> Jokaisella perheenjäsenellä on oma värinsä.</li>
           <li><b>Mikään ei unohdu.</b> Muistutus edellisenä iltana, aamulla tai juuri silloin kun haluat.</li>
           <li><b>Yksi kauppalista kaikille.</b> Kun joku lisää jotain, muut näkevät sen heti.</li>
@@ -357,7 +357,6 @@ footer{padding:26px 0 36px;text-align:center;color:var(--ink2);font-size:15px}
       <figure class="kl-rise"><div class="kl-phone"><img src="klarat/img/klarat-tasks2.webp" alt="Tehtävälista, jossa tekijät näkyvät omilla väreillään" width="585" height="1200" loading="lazy"></div><figcaption><b>Kuka tekee mitä</b>Oma väri jokaiselle</figcaption></figure>
       <figure class="kl-rise"><div class="kl-phone"><img src="klarat/img/klarat-calweek.webp" alt="Kalenterin viikkonäkymä perheen menoineen" width="585" height="1200" loading="lazy"></div><figcaption><b>Koko viikko</b>Koko perheelle</figcaption></figure>
     </div>
-    <p class="kl-note">Kuvissa on keksitty perhe.</p>
 
     <!-- Avslutning -->
     <div class="kl-end kl-rise">
@@ -388,7 +387,7 @@ footer{padding:26px 0 36px;text-align:center;color:var(--ink2);font-size:15px}
 (function(){var kp=document.getElementById('kpage');if(!kp)return;
  kp.addEventListener('click',function(e){var a=e.target.closest('a[href^="#kl-"]');if(!a)return;e.preventDefault();var t=document.getElementById(a.getAttribute('href').slice(1));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})});
  function tidy(){var figs=kp.querySelectorAll('.kl-shots figure'),vis=0;figs.forEach(function(f){if(f.style.display!='none')vis++});
-  if(!vis){['.kl-shots','#kl-skarmar','.kl-note'].forEach(function(q){var el=kp.querySelector(q);if(el)el.style.display='none'});var l=kp.querySelector('.kl-link');if(l)l.style.display='none'}}
+  if(!vis){['.kl-shots','#kl-skarmar'].forEach(function(q){var el=kp.querySelector(q);if(el)el.style.display='none'});var l=kp.querySelector('.kl-link');if(l)l.style.display='none'}}
  kp.querySelectorAll('.kl-shots img').forEach(function(im){function bad(){im.closest('figure').style.display='none';tidy()}im.addEventListener('error',bad);if(im.complete&&!im.naturalWidth&&im.getAttribute('src'))bad()});
  var v=kp.querySelector('.kl-video');if(v){v.addEventListener('error',function(){v.closest('.kl-videobox').style.display='none';kp.querySelector('.kl-hero').style.gridTemplateColumns='1fr'},true);var src=v.querySelector('source')||v;}
  var b=kp.querySelector('.kl-banner');if(b)b.addEventListener('error',function(){b.style.display='none'});

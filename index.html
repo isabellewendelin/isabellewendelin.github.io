@@ -148,7 +148,7 @@ h1,h2,h3{font-weight:500;line-height:1.05}
 .proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
 .pc{border-radius:36px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
 .pv{height:300px;position:relative;overflow:hidden;display:grid;place-items:center}
-.pv.k{background:linear-gradient(140deg,#ff4f8b,#ff9a7a)}
+.pv.k{background:linear-gradient(140deg,#7b6cf0,#d58bd6);display:block}.pv.k img{width:100%;height:100%;object-fit:cover;object-position:left center;transition:transform .6s cubic-bezier(.2,.8,.2,1)}.pc:hover .pv.k img{transform:scale(1.04)}
 .pv.n{background:linear-gradient(140deg,#3b5bff,#8b6bff 60%,#d26bff)}
 .ph{width:120px;aspect-ratio:.5;border:6px solid #0b0c15;border-radius:24px;background:rgba(255,255,255,.3);backdrop-filter:blur(10px);display:grid;place-items:center;text-align:center;color:#fff;font-weight:700;font-size:16px;transform:rotate(-8deg);box-shadow:0 30px 50px rgba(20,20,60,.35)}
 .pb{padding:28px 32px 34px;position:relative}
@@ -163,8 +163,8 @@ h1,h2,h3{font-weight:500;line-height:1.05}
  <div class="wrap">
   <div class="head"><h2 data-t="ownT"></h2><p data-t="ownP"></p></div>
   <div class="inner proj">
-   <article class="pc gw" style="--c:#ff4f8b"><div class="pv k"><div class="ph">Klarat</div></div>
-    <div class="pb"><a class="btn circ gl go" href="#kontakt" aria-label="Klarat"><svg viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></a><h3>Klarat</h3><p data-t="klarat"></p><div class="chips"><span>App</span><span data-t="c1"></span><span>UX / UI</span></div></div></article>
+   <article class="pc gw" style="--c:#a77be8"><a class="pv k" href="#klarat" aria-label="Klarat"><img src="klarat/img/klarat-banner.webp" alt="" loading="lazy"></a>
+    <div class="pb"><a class="btn circ gl go" href="#klarat" aria-label="Klarat"><svg viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></a><h3>Klarat</h3><p data-t="klarat"></p><div class="chips"><span>App</span><span data-t="c1"></span><span>UX / UI</span></div></div></article>
    <article class="pc gw" style="--c:#8b6bff"><div class="pv n"><div class="ph">Nikandra<br>Play</div></div>
     <div class="pb"><a class="btn circ gl go" href="#kontakt" aria-label="Nikandra Play"><svg viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></a><h3>Nikandra Play <span class="wip" data-t="wip"></span></h3><p data-t="nikandra"></p><div class="chips"><span data-t="c2"></span><span>Design</span></div></div></article>
   </div>
@@ -305,6 +305,98 @@ footer{padding:26px 0 36px;text-align:center;color:var(--ink2);font-size:15px}
 .dk:hover{background:rgba(255,255,255,.18)}
 @media(max-width:1000px){.stage{grid-template-columns:1fr;padding-left:0}.num{margin-top:0}.right{flex-direction:row;align-items:center;height:auto}.vline i{width:60px;height:1px}.show .lead{padding-left:0}}
 </style>
+<style>
+.kpage{position:fixed;inset:0;z-index:110;overflow-y:auto;background:#f7f4ff;animation:pin .5s cubic-bezier(.2,.8,.2,1);-webkit-overflow-scrolling:touch}
+.kpage .ktop{position:sticky;top:0;z-index:5;display:flex;align-items:center;padding:10px clamp(14px,3vw,36px);background:rgba(247,244,255,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(123,108,240,.12)}
+.kpage .kback{display:inline-flex;align-items:center;gap:8px;padding:11px 20px 11px 16px;border-radius:999px;font:600 15px Inter,Urbanist,sans-serif;color:#24194f;text-decoration:none;background:rgba(255,255,255,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 24px rgba(40,20,110,.18);transition:transform .2s}
+.kpage .kback:hover{transform:translateX(-2px)}
+.kpage .kback svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<div class="kpage" id="kpage" hidden>
+ <div class="ktop"><a class="kback" href="#projekt"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg><span data-t="back"></span></a></div>
+<!-- ===================== KLARAT – START =====================
+     Klistra in detta där projektet ska synas på din sida.
+     Mappen "klarat" läggs bredvid sidan. Ligger den någon
+     annanstans: ändra "klarat/" i sökvägarna.
+     ========================================================== -->
+<link rel="stylesheet" href="klarat/klarat.css">
+
+<section class="kl" id="klarat" lang="fi" aria-labelledby="kl-title">
+  <!-- Banner -->
+  <img class="kl-banner" src="klarat/img/klarat-banner.webp" alt="Klarat – koko perheen arki yhdessä paikassa" width="2400" height="900">
+
+  <div class="kl-wrap">
+
+    <!-- Intro + video -->
+    <div class="kl-hero">
+      <div>
+        <h2 class="kl-title" id="kl-title">Kaikkea ei tarvitse <em>muistaa itse.</em></h2>
+        <p class="kl-text">Hammaslääkäriajat, uimakoulu, joululahjat ja loppunut maito. Klaratissa koko perhe näkee saman listan ja saman kalenterin – ja jokainen saa omat muistutuksensa. Sano vain, mitä pitää tehdä, niin sovellus hoitaa loput.</p>
+        <ul class="kl-list">
+          <li><b>Sano se, niin se on tehty.</b> ”Hae joulukinkku perjantaina” muuttuu tehtäväksi, jolla on päivä ja tekijä.</li>
+          <li><b>Kaikki tietävät, kuka tekee mitä.</b> Jokaisella perheenjäsenellä on oma värinsä.</li>
+          <li><b>Mikään ei unohdu.</b> Muistutus edellisenä iltana, aamulla tai juuri silloin kun haluat.</li>
+          <li><b>Yksi kauppalista kaikille.</b> Kun joku lisää jotain, muut näkevät sen heti.</li>
+        </ul>
+        <div class="kl-actions">
+          <a class="kl-btn" href="https://klarat-familj.netlify.app" target="_blank" rel="noopener">Kokeile Klaratia</a>
+          <a class="kl-link" href="#kl-skarmar">Katso, miltä se näyttää →</a>
+        </div>
+        <p class="kl-meta">Toimii iPhonessa ja Androidissa · Ei sovelluskauppaa · Suomeksi ja ruotsiksi</p>
+      </div>
+      <div class="kl-videobox kl-rise"><video class="kl-video" src="klarat/video/klarat-esittelyvideo.mp4" poster="klarat/video/klarat-poster.jpg"
+             width="720" height="1280" autoplay muted loop playsinline controls preload="metadata"
+             aria-label="Klaratin esittelyvideo (ilman ääntä)"></video></div>
+    </div>
+
+    <!-- Skärmbilder -->
+    <h3 class="kl-h3 kl-rise" id="kl-skarmar">Kaikki mitä perhe tarvitsee – <em>yhdessä sovelluksessa.</em></h3>
+    <div class="kl-shots">
+      <figure class="kl-rise"><div class="kl-phone"><img src="klarat/img/klarat-home1.webp" alt="Yleiskatsaus: päivän menot ja tärkeimmät tehtävät" width="585" height="1200" loading="lazy"></div><figcaption><b>Päivä yhdellä silmäyksellä</b>Tärkein ensin</figcaption></figure>
+      <figure class="kl-rise"><div class="kl-phone"><img src="klarat/img/klarat-assist.webp" alt="Avustaja ehdottaa tehtävää kirjoitetusta lauseesta" width="585" height="1200" loading="lazy"></div><figcaption><b>Sano se – valmis</b>Avustaja hoitaa loput</figcaption></figure>
+      <figure class="kl-rise"><div class="kl-phone"><img src="klarat/img/klarat-tasks2.webp" alt="Tehtävälista, jossa tekijät näkyvät omilla väreillään" width="585" height="1200" loading="lazy"></div><figcaption><b>Kuka tekee mitä</b>Oma väri jokaiselle</figcaption></figure>
+      <figure class="kl-rise"><div class="kl-phone"><img src="klarat/img/klarat-calweek.webp" alt="Kalenterin viikkonäkymä perheen menoineen" width="585" height="1200" loading="lazy"></div><figcaption><b>Koko viikko</b>Koko perheelle</figcaption></figure>
+    </div>
+    <p class="kl-note">Kuvissa on keksitty perhe.</p>
+
+    <!-- Avslutning -->
+    <div class="kl-end kl-rise">
+      <h3 class="kl-h3">Vähemmän muistuttelua. <em>Enemmän yhteistä aikaa.</em></h3>
+      <a class="kl-btn" href="https://klarat-familj.netlify.app" target="_blank" rel="noopener">Ota Klarat käyttöön</a>
+    </div>
+
+  </div>
+</section>
+
+<script>
+/* Klarat: mjuk in-animation när man scrollar (hoppas över vid "minska rörelse") */
+(function () {
+  var root = document.getElementById("klarat");
+  if (!root || !("IntersectionObserver" in window)) return;
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var v = root.querySelector("video"); if (v) { v.removeAttribute("autoplay"); v.pause(); } return;
+  }
+  root.classList.add("kl-js");
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
+  }, { rootMargin: "0px 0px -6% 0px" });
+  root.querySelectorAll(".kl-rise").forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 70 + "ms"; io.observe(el); });
+})();
+</script>
+<!-- ===================== KLARAT – SLUT ===================== -->
+<script>
+(function(){var kp=document.getElementById('kpage');if(!kp)return;
+ kp.addEventListener('click',function(e){var a=e.target.closest('a[href^="#kl-"]');if(!a)return;e.preventDefault();var t=document.getElementById(a.getAttribute('href').slice(1));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})});
+ function tidy(){var figs=kp.querySelectorAll('.kl-shots figure'),vis=0;figs.forEach(function(f){if(f.style.display!='none')vis++});
+  if(!vis){['.kl-shots','#kl-skarmar','.kl-note'].forEach(function(q){var el=kp.querySelector(q);if(el)el.style.display='none'});var l=kp.querySelector('.kl-link');if(l)l.style.display='none'}}
+ kp.querySelectorAll('.kl-shots img').forEach(function(im){function bad(){im.closest('figure').style.display='none';tidy()}im.addEventListener('error',bad);if(im.complete&&!im.naturalWidth&&im.getAttribute('src'))bad()});
+ var v=kp.querySelector('.kl-video');if(v){v.addEventListener('error',function(){v.closest('.kl-videobox').style.display='none';kp.querySelector('.kl-hero').style.gridTemplateColumns='1fr'},true);var src=v.querySelector('source')||v;}
+ var b=kp.querySelector('.kl-banner');if(b)b.addEventListener('error',function(){b.style.display='none'});
+})();
+</script>
+
+
+</div>
 <div class="page" id="page" hidden>
  <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lbT">
   <div class="lb-box">
@@ -709,7 +801,10 @@ function renderGrid(){
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
 /* router */
 const page=$('#page');let lastY=0;
+const kpage=$('#kpage');
 function route(){
+ if(location.hash=='#klarat'){if(kpage.hidden){if(page.hidden)lastY=scrollY;kpage.hidden=false;document.body.style.overflow='hidden';kpage.scrollTop=0}return}
+ else if(!kpage.hidden){kpage.hidden=true;if(page.hidden)document.body.style.overflow='';if(location.hash=='#projekt')$('#projekt').scrollIntoView({behavior:'instant'})}
  const k=SLUG.indexOf(location.hash.slice(1));
  if(k>=0){if(page.hidden){lastY=scrollY;page.hidden=false;document.body.style.overflow='hidden'}setCat(k);page.scrollTop=0;$('#stack').focus({preventScroll:true})}
  else if(!page.hidden){closeLB();page.hidden=true;document.body.style.overflow='';if(location.hash=='#arbeten')$('#arbeten').scrollIntoView({behavior:'instant'})}
@@ -722,7 +817,7 @@ const bc=$('#bc');bc.onclick=()=>bc.classList.toggle('flip');
 $('#mail').addEventListener('click',e=>{e.preventDefault();bc.classList.add('flip');bc.scrollIntoView({block:'center',behavior:RM?'auto':'smooth'})});
 bc.addEventListener('pointermove',e=>{if(RM)return;const r=bc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;bc.style.transform=`rotateX(${(.5-y)*14}deg) rotateY(${(x-.5)*18}deg)`;bc.style.setProperty('--mx',x*100+'%');bc.style.setProperty('--my',y*100+'%')});
 bc.addEventListener('pointerleave',()=>{bc.style.transform=''});
-addEventListener('keydown',e=>{if(e.key=='Escape'&&!page.hidden)location.hash='arbeten'});
+addEventListener('keydown',e=>{if(e.key=='Escape'&&!page.hidden)location.hash='arbeten';else if(e.key=='Escape'&&!kpage.hidden)location.hash='projekt'});
 function set(l){
  lang=l;const d=T[l];document.documentElement.lang=l;
  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=d[e.dataset.t]);

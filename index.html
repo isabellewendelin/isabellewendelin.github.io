@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isabelle Wendelin – Marketing &amp; Design</title>
+<meta name="claude:search" content="A personal portfolio website for a marketing and design specialist in Swedish, Finnish and English. A dark hero where colourful category cards fan out in 3D as you scroll, a grid of work categories that each open their own page with a 3D stacked card carousel of material, plus own projects, services and contact. real-estate-style hero UI.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons-font@16.38.1/font/simple-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&family=Oswald:wght@200;300;400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#fff;--ink2:rgba(255,255,255,.62);--navy:#8b6bff;--glow:#ff9e7a;--bg:#06070c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(50% 40% at 85% 35%,rgba(139,107,255,.18) 0,transparent 70%),radial-gradient(45% 40% at 5% 65%,rgba(79,110,255,.14) 0,transparent 70%),radial-gradient(50% 40% at 70% 95%,rgba(59,91,255,.16) 0,transparent 70%),var(--bg);background-attachment:fixed;color:var(--ink);font:16px/1.55 Urbanist,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:500;line-height:1.05}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(16px,3vw,40px)}
+.gl{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);box-shadow:0 8px 32px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.12)}
+.gw{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);box-shadow:0 20px 50px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:500 16px Urbanist,sans-serif;color:inherit;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{transform:translateY(-1px);background:rgba(255,255,255,.16)}
+.circ{width:52px;height:52px;padding:0;border-radius:50%;flex:none}
+.btn svg,.ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--navy)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;height:230vh}
+.hs{position:sticky;top:12px;margin:12px;height:calc(100svh - 24px);min-height:620px;border-radius:40px;overflow:hidden;background:#06070c;color:#fff}
+.hbg{position:absolute;left:50%;top:44%;width:min(1100px,90vw);aspect-ratio:1.6;border-radius:50%;transform:translate(-50%,-50%);background:#231c6b;filter:blur(140px);opacity:.32;transition:background-color .9s}
+.hgrid{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;mask-image:radial-gradient(70% 60% at 50% 45%,#000,transparent)}
+.hnav{position:absolute;z-index:20;left:14px;right:14px;top:14px;display:flex;align-items:center;gap:12px}
+.hn{display:flex;align-items:center;gap:clamp(14px,3vw,40px);border-radius:999px;padding:6px 10px 6px 7px;min-height:60px;flex:1}
+.hn .brand{display:flex;align-items:center;gap:12px;font-weight:600;letter-spacing:.16em;font-size:14px;margin-right:auto}
+.hn ul{display:flex;gap:clamp(14px,2.6vw,36px);list-style:none;margin:0;padding:0}
+.hn ul a{opacity:.8;font-size:16px;padding:10px 0}.hn ul a:hover{opacity:1}
+.dkg{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:#fff}
+.dkg:hover{background:rgba(255,255,255,.16)}
+.lang{display:flex;gap:2px}.lang button{font:600 14px Urbanist,sans-serif;color:#fff;background:none;border:1px solid transparent;border-radius:99px;min-width:44px;height:44px;cursor:pointer;opacity:.75}.lang button[aria-pressed=true]{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.4);opacity:1}
+.hnav>.btn{min-height:60px;padding:0 26px}
+.hmark{position:absolute;left:50%;top:13%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px}.hmark small{font-size:11px;letter-spacing:.42em;text-transform:uppercase;opacity:.6;white-space:nowrap;padding-left:.42em}
+.iw{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2)}
+.fan{position:absolute;left:50%;top:47%;width:0;height:0;perspective:1400px;touch-action:pan-y}
+.fc{position:absolute;left:0;top:0;width:clamp(150px,17vw,250px);aspect-ratio:.9;border-radius:20px;overflow:hidden;border:1.5px solid rgba(255,255,255,.35);box-shadow:0 30px 60px rgba(0,0,0,.6);cursor:pointer;will-change:transform;transform-style:preserve-3d;padding:0;font:inherit;color:#fff}
+.fc{background:#15161f;overflow:hidden}
+.fc{container-type:size}
+.fc img{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);max-width:76cqw;max-height:66cqh;width:auto;height:auto;border-radius:5px;box-shadow:0 14px 30px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.15)}
+.fc span{z-index:2}
+.fc span{position:absolute;left:12px;bottom:10px;font-size:12px;font-weight:600;letter-spacing:.06em;background:rgba(0,0,0,.25);backdrop-filter:blur(8px);padding:3px 10px;border-radius:99px}
+.htxt{position:absolute;left:0;right:0;bottom:9%;text-align:center;padding:0 16px}
+.hcat{font-size:13px;letter-spacing:.3em;text-transform:uppercase;opacity:.7;min-height:1.5em}
+.htxt h1{font-weight:300;font-size:clamp(38px,5.4vw,76px);letter-spacing:-.01em;margin-top:10px}
+.hb{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:26px}
+.enter{white-space:nowrap;display:inline-flex;align-items:center;gap:14px;min-height:54px;padding:0 8px 0 26px;border-radius:999px;font-weight:600;font-size:16px}
+.enter b{width:40px;height:40px;border-radius:50%;background:#fff;color:#06070c;display:grid;place-items:center}
+.enter b svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.shint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:.55;display:flex;flex-direction:column;align-items:center;gap:6px}
+.shint i{width:1px;height:28px;background:linear-gradient(#fff,transparent);animation:sh 1.8s infinite}
+@keyframes sh{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-width:900px){.hn ul{display:none}.hnav>.btn{display:none}.hn .brand>span:last-child{display:none}}
+@media(max-width:600px){.shint{display:none}.enter{padding-left:18px}.fc{width:42vw}.htxt{bottom:7%}.hmark{top:16%}}
+</style>
+<section class="hero" id="start">
+ <div class="hs">
+  <div class="hbg" id="hbg"></div><div class="hgrid"></div>
+  <div class="hnav">
+   <nav class="hn dkg" aria-label="Huvudmeny">
+    <a class="brand" href="#start"><span class="iw"><svg width="30" height="22" viewBox="0 0 44 32" aria-hidden="true"><defs><linearGradient id="iwg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="44" y2="32"><stop offset="0" stop-color="#4f8bff"/><stop offset="1" stop-color="#8b6bff"/></linearGradient></defs><g fill="none" stroke="url(#iwg)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v24"/><path d="M13 4l5.5 24L24 9l5.5 19L35 4"/></g><circle cx="40.5" cy="27.5" r="1.8" fill="#4f8bff"/></svg></span><span>ISABELLE WENDELIN</span></a>
+    <ul><li><a href="#arbeten" data-t="work"></a></li><li><a href="#projekt" data-t="ownT"></a></li><li><a href="#tjanster" data-t="services"></a></li><li><a href="#om" data-t="aboutT"></a></li></ul>
+    <div class="lang" role="group" aria-label="Language"><button data-l="sv">SV</button><button data-l="fi">FI</button><button data-l="en">EN</button></div>
+    <button class="mbtn" id="mbtn" aria-label="Meny" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
+   </nav>
+   <div class="mnav" id="mnav" hidden><a href="#arbeten" data-t="work"></a><a href="#projekt" data-t="ownT"></a><a href="#tjanster" data-t="services"></a><a href="#om" data-t="aboutT"></a><a class="mtalk" href="#kontakt"><span data-t="talk"></span><svg viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></a></div>
+   <a class="btn dkg" href="#kontakt"><span data-t="talk"></span><svg viewBox="0 0 24 24" style="stroke:#8fb0ff"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+  </div>
+  <div class="hmark"><svg width="74" height="54" viewBox="0 0 44 32" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v24"/><path d="M13 4l5.5 24L24 9l5.5 19L35 4"/></g><circle cx="40.5" cy="27.5" r="1.5" fill="#4f8bff"/></svg><small>Isabelle Wendelin</small></div>
+  <div class="fan" id="fan"></div>
+  <div class="htxt">
+   <p class="hcat" id="hcat"></p>
+   <h1 data-t="role">Marketing &amp; Design</h1>
+   <div class="hb">
+    <button class="btn circ dkg" id="hp" aria-label="Föregående"><svg viewBox="0 0 24 24"><path d="M15 18 9 12l6-6"/></svg></button>
+    <a class="enter dkg" href="#arbeten"><span data-t="see"></span><b><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
+    <button class="btn circ dkg" id="hn" aria-label="Nästa"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+   </div>
+  </div>
+  <div class="shint" id="shint"><span data-t="scroll"></span><i></i></div>
+ </div>
+</section>
+
+
+<style>
+.rail{position:fixed;z-index:30;left:26px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px;padding:10px;border-radius:30px;background:rgba(20,20,32,.45)}
+.rail a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;transition:background .2s}
+.rail a:hover,.rail a.on{background:#fff;color:#07080d}
+.rail .me{background:linear-gradient(140deg,#4f8bff,#8b6bff);font-weight:700;font-size:15px;margin:6px 0}
+
+@media(max-width:1000px){.rail{display:none}}
+</style>
+<nav class="rail gl" aria-label="Sektioner">
+ <a href="#start" class="on" aria-label="Start"><svg class="ico" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg></a>
+ <a href="#arbeten" aria-label="REIM"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></a>
+ <a href="#projekt" aria-label="Projekt"><svg class="ico" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg></a>
+ <a href="#tjanster" aria-label="Tjänster"><svg class="ico" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg></a>
+ <a href="#om" class="me" aria-label="Om mig">IW</a>
+ <a href="#kontakt" aria-label="Kontakt"><svg class="ico" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+</nav>
+
+<style>
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.cg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cg{grid-template-columns:1fr}}
+.cc{border-radius:32px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.cc:hover{transform:translateY(-6px);box-shadow:0 30px 60px rgba(0,0,0,.5);border-color:rgba(255,255,255,.3)}
+.ct{position:relative;aspect-ratio:1.5;overflow:hidden}
+.ct{background:#15161f}
+.ct{container-type:size}
+.ct img{position:absolute;left:50%;top:50%;translate:-50% -50%;max-width:78cqw;max-height:76cqh;width:auto;height:auto;border-radius:6px;box-shadow:0 16px 34px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.15);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.cc:hover .ct img{transform:scale(1.06)}
+.ct em{position:absolute;right:14px;top:14px;font-style:normal;font-size:13px;font-weight:600;color:#fff;background:rgba(0,0,0,.5);padding:4px 11px;border-radius:99px}
+.cb{position:relative;padding:22px 24px 26px}
+.cb small{font:300 15px Oswald,'Arial Narrow',sans-serif;color:var(--ink2);letter-spacing:.1em}
+.cb h3{font-size:24px;font-weight:600;margin-top:4px}
+.cb p{margin-top:6px;color:var(--ink2);font-size:15px}
+.cb .btn{position:absolute;right:20px;top:-26px;background:rgba(10,10,20,.45);color:#fff}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+</style>
+<section class="band" id="arbeten">
+ <div class="wrap">
+  <div class="head"><h2 data-t="reimT"></h2><p data-t="reimP"></p></div>
+  <div class="inner cg" id="cg"></div>
+ </div>
+</section>
+
+
+<style>
+.band{padding:clamp(70px,9vw,120px) 0}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:40px;padding-left:clamp(0px,6vw,90px)}
+.head h2{font-size:clamp(38px,5vw,64px);font-weight:300;letter-spacing:-.015em}
+.head p{max-width:500px;color:var(--ink2);font-size:18px}
+.inner{padding-left:clamp(0px,6vw,90px)}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.pc{border-radius:36px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.pv{height:300px;position:relative;overflow:hidden;display:grid;place-items:center}
+.pv.k{background:linear-gradient(140deg,#ff4f8b,#ff9a7a)}
+.pv.n{background:linear-gradient(140deg,#3b5bff,#8b6bff 60%,#d26bff)}
+.ph{width:120px;aspect-ratio:.5;border:6px solid #0b0c15;border-radius:24px;background:rgba(255,255,255,.3);backdrop-filter:blur(10px);display:grid;place-items:center;text-align:center;color:#fff;font-weight:700;font-size:16px;transform:rotate(-8deg);box-shadow:0 30px 50px rgba(20,20,60,.35)}
+.pb{padding:28px 32px 34px;position:relative}
+.pb h3{font-size:30px;font-weight:500;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pb p{margin-top:8px;color:var(--ink2);font-size:18px}
+.pb .go{position:absolute;right:26px;top:-26px;background:rgba(10,10,20,.45)}
+.wip{font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;background:linear-gradient(120deg,#4f8bff,#8b6bff);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:14px;padding:5px 14px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:var(--ink2)}
+</style>
+<section class="band" id="projekt">
+ <div class="wrap">
+  <div class="head"><h2 data-t="ownT"></h2><p data-t="ownP"></p></div>
+  <div class="inner proj">
+   <article class="pc gw" style="--c:#ff4f8b"><div class="pv k"><div class="ph">Klarat</div></div>
+    <div class="pb"><a class="btn circ gl go" href="#kontakt" aria-label="Klarat"><svg viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></a><h3>Klarat</h3><p data-t="klarat"></p><div class="chips"><span>App</span><span data-t="c1"></span><span>UX / UI</span></div></div></article>
+   <article class="pc gw" style="--c:#8b6bff"><div class="pv n"><div class="ph">Nikandra<br>Play</div></div>
+    <div class="pb"><a class="btn circ gl go" href="#kontakt" aria-label="Nikandra Play"><svg viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></a><h3>Nikandra Play <span class="wip" data-t="wip"></span></h3><p data-t="nikandra"></p><div class="chips"><span data-t="c2"></span><span>Design</span></div></div></article>
+  </div>
+ </div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.sc{border-radius:30px;padding:26px 24px}
+.sc b{display:block;font-size:44px;font-weight:300;line-height:1;background:linear-gradient(120deg,#4f8bff,#8b6bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sc h3{margin-top:18px;font-size:21px;font-weight:600}
+.sc p{margin-top:6px;font-size:15px;color:var(--ink2)}
+</style>
+<section class="band" id="tjanster" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><h2 data-t="services"></h2><p data-t="svcP"></p></div>
+  <div class="inner svc" id="svc"></div>
+ </div>
+</section>
+
+<style>
+.ab{padding:clamp(70px,9vw,130px) 0}
+.ab-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(30px,6vw,90px);align-items:start;padding-left:clamp(0px,6vw,90px)}
+.ab-ph{margin:0;position:sticky;top:40px;aspect-ratio:.78;border-radius:32px;overflow:hidden;border:1px solid rgba(255,255,255,.1);box-shadow:0 50px 90px -40px rgba(79,110,255,.5)}
+.ab-ph img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;object-position:62% 62%;will-change:transform}
+.ab-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,7,12,0) 55%,rgba(6,7,12,.88))}
+.ab-ph figcaption{position:absolute;z-index:2;left:22px;right:22px;bottom:20px;display:flex;align-items:center;gap:14px}
+.ab-ph figcaption b{display:block;font-size:18px;font-weight:600}.ab-ph figcaption small{color:var(--ink2);font-size:14px}
+.ab-ph .iw{flex:none;background:rgba(6,7,12,.6)}
+.ab-t h2{font-size:clamp(56px,8vw,124px);font-weight:300;line-height:.95;letter-spacing:-.02em}
+.ab-t h2::after{content:"";display:block;width:56px;height:2px;margin-top:22px;background:linear-gradient(90deg,#4f8bff,#8b6bff)}
+.ab-lead{margin-top:26px;font-size:clamp(19px,1.6vw,23px);line-height:1.5;color:rgba(255,255,255,.85);max-width:30em}
+.ab-st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:34px;max-width:520px}
+.ab-st a{display:block;padding:22px 24px;border-radius:24px;background:#0f1018;border:1px solid rgba(255,255,255,.08);transition:border-color .3s,transform .3s}
+.ab-st a:hover{border-color:#8b6bff;transform:translateY(-4px)}
+.ab-st b{display:block;font-size:56px;font-weight:300;line-height:1;background:linear-gradient(120deg,#4f8bff,#8b6bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ab-st span{display:block;margin-top:6px;color:var(--ink2);font-size:15px}
+.ab-txt p{margin-top:16px;font-size:17px;line-height:1.65;color:rgba(255,255,255,.72);max-width:36em}
+.ab-txt p:first-child{margin-top:26px;font-size:clamp(19px,1.6vw,22px);line-height:1.5;color:rgba(255,255,255,.9)}
+.edu{display:grid;gap:10px;margin-top:14px;max-width:600px}
+.edu div{display:flex;gap:16px;align-items:center;padding:16px 20px;border-radius:20px;background:#0f1018;border:1px solid rgba(255,255,255,.08)}
+.edu svg{flex:none;width:26px;height:26px;fill:none;stroke:#8fb0ff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.edu b{display:block;font-weight:600;font-size:16px}.edu span{display:block;color:var(--ink2);font-size:14px;margin-top:2px}
+.ab-k{margin-top:36px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink2)}
+.tools{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px;max-width:600px}
+.tool{aspect-ratio:1;border-radius:20px;background:#0f1018;border:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:8px;transition:transform .3s,border-color .3s,box-shadow .3s}
+.tool:hover{transform:translateY(-4px);border-color:var(--tc,#6f7dff);box-shadow:0 20px 40px -20px var(--tc,#6f7dff)}
+.tool .si{font-size:28px;line-height:1;color:var(--tc,#fff);transition:color .3s}.tool .ti{width:30px;height:30px;fill:none;stroke:var(--tc,#fff);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
+.tool span{font-size:12px;color:var(--ink2);line-height:1.2;margin-top:4px}
+@media(max-width:560px){.tools{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ab-sv{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.ab-sv span{font-size:14px;padding:6px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.16);color:rgba(255,255,255,.8)}
+@media(max-width:860px){.ab-g{grid-template-columns:1fr;padding-left:clamp(16px,3vw,40px)}.ab-ph{max-width:520px;position:relative;top:0}}
+</style>
+<section class="ab" id="om">
+ <div class="wrap ab-g">
+  <figure class="ab-ph reveal"><img id="abImg" src="me-photo.webp" alt="Isabelle Wendelin" width="1100" height="1650" loading="lazy"><figcaption><span class="iw"><svg width="26" height="18" viewBox="0 0 44 32" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v24"/><path d="M13 4l5.5 24L24 9l5.5 19L35 4"/></g><circle cx="40.5" cy="27.5" r="1.6" fill="#4f8bff"/></svg></span><span><b>Isabelle Wendelin</b><small data-t="role">Marketing &amp; Design</small></span></figcaption></figure>
+  <div class="ab-t">
+   <h2 data-t="aboutT"></h2>
+   <div class="ab-txt" id="abTxt"></div>
+   <p class="ab-k" data-t="eduT"></p><div class="edu" id="edu"></div>
+   <p class="ab-k" data-t="toolsT"></p><div class="tools" id="tools"></div>
+   <div class="ab-sv" id="absv"></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.ct3{position:relative;margin:12px;border-radius:40px;overflow:hidden;padding:clamp(70px,9vw,130px) 0;background:#0b0c15;border:1px solid rgba(255,255,255,.08)}
+.ct3::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(60% 70% at 70% 50%,#000,transparent)}
+.ct3::after{content:"";position:absolute;right:-10%;top:10%;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(79,110,255,.35),rgba(139,107,255,.12),transparent);pointer-events:none}
+.ct-g{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,6vw,80px);align-items:center;padding-left:clamp(0px,6vw,90px)}
+.ct-k{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink2)}
+.ct3 h2{font-size:clamp(44px,6.2vw,96px);font-weight:300;letter-spacing:-.025em;line-height:1;margin-top:18px}
+.ct3 h2::after{content:"";display:block;width:56px;height:2px;margin-top:24px;background:linear-gradient(90deg,#4f8bff,#8b6bff)}
+.ct3 .lead2{margin-top:24px;max-width:30em;font-size:19px;color:var(--ink2)}
+.ct-b{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.cta2{display:inline-flex;align-items:center;gap:14px;min-height:60px;padding:0 8px 0 28px;border-radius:999px;background:#fff;color:#07080d;font-weight:600;font-size:18px;transition:background .25s,transform .25s}
+.cta2:hover{background:#e3e9ff;transform:translateY(-2px)}
+.cta2 b{width:44px;height:44px;border-radius:50%;background:#07080d;color:#fff;display:grid;place-items:center}
+.cta2 b svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.ct-b .btn{min-height:60px;padding:0 26px;font-size:17px}
+.bc-w{perspective:1200px;display:flex;flex-direction:column;align-items:center;gap:18px}
+.bc{position:relative;width:min(460px,100%);aspect-ratio:1.6;border:0;padding:0;background:none;cursor:pointer;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.8,.2,1);font:inherit;color:#fff;text-align:left}
+.bc.flip .bc-in{transform:rotateY(180deg)}
+.bc-in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.bc-f,.bc-r{position:absolute;inset:0;border-radius:22px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;padding:7% 8%;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 40px 80px -30px rgba(79,110,255,.6),0 0 0 1px rgba(255,255,255,.12) inset}
+.bc-f{background:radial-gradient(80% 90% at 100% 0,#8b6bff 0,transparent 60%),radial-gradient(70% 80% at 0 100%,#2a46ff 0,transparent 65%),#11143a}
+.bc-f::after,.bc-r::after{content:"";position:absolute;inset:0;background:radial-gradient(40% 50% at var(--mx,30%) var(--my,20%),rgba(255,255,255,.28),transparent 70%);mix-blend-mode:overlay;pointer-events:none}
+.bc-top{display:flex;justify-content:space-between;align-items:flex-start}
+.bc-top small{font-size:11px;letter-spacing:.3em;text-transform:uppercase;opacity:.7}
+.bc-f b{display:block;font-size:clamp(20px,2.2vw,28px);font-weight:500}
+.bc-f span{display:block;font-size:14px;opacity:.75;margin-top:2px}
+.bc-r{transform:rotateY(180deg);background:#0f1018;border:1px solid rgba(255,255,255,.1)}
+.bc-r dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:15px}
+.bc-r dt{color:var(--ink2)}.bc-r dd{margin:0}
+.bc-r .bar{height:3px;border-radius:3px;background:linear-gradient(90deg,#4f8bff,#8b6bff);width:40%}
+.bc-hint{font-size:17px;font-weight:500;color:#fff;display:inline-flex;align-items:center;gap:10px}.bc-hint .ico{width:22px;height:22px;stroke:#8fb0ff;animation:spinh 2.4s ease-in-out infinite}@keyframes spinh{0%,60%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+footer{padding:26px 0 36px;text-align:center;color:var(--ink2);font-size:15px}
+@media(max-width:860px){.ct-g{grid-template-columns:1fr;padding-left:clamp(16px,3vw,40px)}}
+</style>
+<section class="ct3" id="kontakt">
+ <div class="wrap ct-g">
+  <div>
+   <p class="ct-k" data-t="talk"></p>
+   <h2 data-t="ctaT"></h2>
+   <p class="lead2" data-t="ctaP"></p>
+   <div class="ct-b"><a class="cta2" id="mail" href="#kontakt"><span data-t="talk"></span><b><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a><a class="btn dk" href="#arbeten"><span data-t="see"></span></a></div>
+  </div>
+  <div class="bc-w">
+   <button class="bc" id="bc" aria-label="Visitkort"><div class="bc-in">
+    <div class="bc-f"><div class="bc-top"><svg width="54" height="39" viewBox="0 0 44 32" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v24"/><path d="M13 4l5.5 24L24 9l5.5 19L35 4"/></g><circle cx="40.5" cy="27.5" r="1.7" fill="#8fb0ff"/></svg><small>2026</small></div><div><b>Isabelle Wendelin</b><span data-t="role">Marketing &amp; Design</span></div></div>
+    <div class="bc-r"><div class="bar"></div><dl><dt data-t="emailL"></dt><dd id="bcE"></dd><dt>LinkedIn</dt><dd id="bcL"></dd><dt data-t="f3L"></dt><dd>SV · FI · EN</dd></dl><div class="bc-top"><small data-t="role">Marketing &amp; Design</small><svg width="30" height="22" viewBox="0 0 44 32" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v24"/><path d="M13 4l5.5 24L24 9l5.5 19L35 4"/></g></svg></div></div>
+   </div></button>
+   <p class="bc-hint"><svg class="ico" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5"/></svg><span data-t="flip"></span></p>
+  </div>
+ </div>
+</section>
+<style>
+.page{position:fixed;inset:0;z-index:100;overflow-y:auto;background:#1b1b1f;animation:pin .5s cubic-bezier(.2,.8,.2,1)}@keyframes pin{from{opacity:0;transform:scale(1.03)}}.ptop{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px clamp(16px,3vw,40px);background:linear-gradient(#1b1b1f,rgba(27,27,31,0))}.ptop .sp{color:#bdbdc6}
+.show{background:radial-gradient(80% 60% at 50% 40%,#2b2b31 0,#1b1b1f 70%);color:#e9e9ee;padding:10px 0 clamp(40px,5vw,70px);overflow:hidden;min-height:calc(100% - 80px)}
+.show .lead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;padding-left:clamp(0px,6vw,90px)}
+.show .lead h2{font:300 clamp(40px,6vw,84px)/1 Oswald,'Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.01em;color:#fff}
+.show .lead p{max-width:460px;color:#b9b9c4;font-size:18px}
+.sp{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#9d9da8;line-height:2;white-space:pre-line}
+.stage{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr) minmax(0,200px);gap:30px;align-items:center;margin-top:50px;padding-left:clamp(0px,6vw,90px)}
+.side .line{width:34px;height:1px;background:#9d9da8;margin-bottom:22px}
+.num{font:200 clamp(64px,8vw,110px)/1 Oswald,'Arial Narrow',sans-serif;color:#bdbdc6;margin-top:50px}
+.side .line2{width:34px;height:1px;background:#9d9da8;margin:24px 0}
+.cat{font:400 clamp(38px,4.4vw,64px)/.95 Oswald,'Arial Narrow',sans-serif;text-transform:uppercase;color:#fff;letter-spacing:.005em}
+.cdesc{margin-top:22px;max-width:240px}
+.right{display:flex;flex-direction:column;align-items:flex-end;gap:40px;height:100%;justify-content:space-between}
+.vline{display:flex;gap:22px;align-items:center}
+.vline i{width:1px;height:160px;background:#77777f}
+.sample{font-size:12px;color:#8a8a95;text-align:right}
+.ctrl{display:flex;gap:10px}
+.dk{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);color:#fff;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.dk:hover{background:rgba(255,255,255,.18)}
+@media(max-width:1000px){.stage{grid-template-columns:1fr;padding-left:0}.num{margin-top:0}.right{flex-direction:row;align-items:center;height:auto}.vline i{width:60px;height:1px}.show .lead{padding-left:0}}
+</style>
+<div class="page" id="page" hidden>
+ <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lbT">
+  <div class="lb-box">
+   <div class="lb-h"><div><small id="lbC"></small><h3 id="lbT"></h3></div><span id="lbN"></span><button class="btn circ dk" id="lbX" aria-label="Stäng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+   <div class="lb-s"><button class="btn circ dk lb-nav" id="lbP" aria-label="Föregående"><svg viewBox="0 0 24 24"><path d="M15 18 9 12l6-6"/></svg></button><div class="lb-m"></div><button class="btn circ dk lb-nav" id="lbN2" aria-label="Nästa"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button></div>
+   <i class="lb-p"><b></b></i><div class="lb-d"></div>
+  </div>
+ </div>
+ <div class="ptop"><a class="btn dk" href="#arbeten" id="back"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg><span data-t="back"></span></a><span class="sp" data-t="reimT" style="white-space:nowrap"></span></div>
+<section class="show">
+ <div class="wrap">
+  <div class="lead"><div class="sp" data-t="topList"></div></div>
+  <div class="stage">
+   <div class="side">
+    <div class="num" id="num">01</div>
+    <div class="line2"></div>
+    <h3 class="cat" id="cat"></h3>
+    <div class="sp cdesc" id="cdesc"></div>
+    <div class="ctrl" style="margin-top:28px"><button class="btn circ dk" id="pc" aria-label="Föregående kategori"><svg viewBox="0 0 24 24"><path d="M15 18 9 12l6-6"/></svg></button><button class="btn circ dk" id="nc" aria-label="Nästa kategori"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button></div>
+   </div>
+
+   <style>
+   .stack{position:relative;height:clamp(520px,60vw,700px);perspective:1100px;perspective-origin:50% 50%;touch-action:none;cursor:grab;outline:none}
+   .stack:active{cursor:grabbing}.stack.drag .it,.stack.drag .sh{transition:none}.it .sh{position:absolute;inset:0;z-index:3;background:#0b0b10;opacity:0;pointer-events:none;transition:opacity .42s;will-change:opacity}.stack:focus-visible{outline:none;box-shadow:none}
+   .it{position:absolute;left:50%;top:50%;width:min(480px,82%);aspect-ratio:1.28;margin:0;border-radius:16px;overflow:hidden;transform-style:preserve-3d;transition:transform .42s cubic-bezier(.2,.85,.25,1),opacity .42s;will-change:transform,opacity;backface-visibility:hidden;box-shadow:0 18px 36px rgba(0,0,0,.5);background:#333}
+   .art{position:absolute;inset:0;display:grid;place-items:center}
+   .it figcaption{position:absolute;left:14px;bottom:12px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.28);backdrop-filter:blur(8px);padding:4px 10px;border-radius:99px}
+   .it{background:#202127}
+.it::before{content:"";position:absolute;inset:-20px;background:var(--bg) center/cover;filter:blur(22px) brightness(.55);transform:scale(1.1)}
+.it .fr,.it video{position:absolute;inset:0;width:100%;height:100%}
+.it video{object-fit:cover}
+.it img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.it img.on{opacity:1}
+.it.kb.playing img.on,.it.playing .kb img.on{animation:kb 2.8s ease-out both}
+.it.still.playing img.on{animation:kb 6s ease-out both}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
+.it .play{position:absolute;z-index:4;left:50%;top:50%;width:64px;height:64px;margin:-32px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.4);transition:opacity .3s,transform .3s}
+.it .play svg{width:26px;height:26px;fill:#fff;margin-left:3px}
+.it.playing .play{opacity:0;transform:scale(1.3)}
+.it .prog{position:absolute;z-index:4;left:14px;right:14px;top:12px;height:3px;border-radius:3px;background:rgba(255,255,255,.25);overflow:hidden}
+.it .prog b{display:block;height:100%;width:0;background:#fff}
+.it .dots{position:absolute;z-index:4;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:6px}
+.it .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.45);transition:background .3s,transform .3s}
+.it .dots i.on{background:#fff;transform:scale(1.3)}
+.it .cnt{position:absolute;z-index:4;right:12px;top:12px;font-size:12px;font-weight:600;color:#fff;background:rgba(0,0,0,.45);padding:3px 9px;border-radius:99px}
+.it figcaption{z-index:4;max-width:calc(100% - 28px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.it.multi figcaption{bottom:30px}
+.it .sh{z-index:5}
+   .sv{position:absolute;right:-56px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:9}
+   @media(max-width:700px){.sv{right:0;top:auto;bottom:-10px;transform:none;flex-direction:row}.it{width:86%}}
+   </style>
+   <div style="position:relative">
+    <div class="stack" id="stack" tabindex="0" role="listbox" aria-label="Material"></div>
+    <div class="sv"><button class="btn circ dk" id="up" aria-label="Föregående"><svg viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg></button><button class="btn circ dk" id="dn" aria-label="Nästa"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button></div>
+   </div>
+
+   <div class="right">
+    <div class="vline"><i></i><div class="sp" data-t="right"></div></div>
+    <div><div class="sp" data-t="br" style="text-align:right"></div><p class="sample" id="cnt" style="margin-top:16px;font-size:14px;color:#bdbdc6"></p></div>
+   </div>
+  </div>
+
+  <style>
+  .cats{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 8px;margin-top:44px;margin-left:clamp(0px,6vw,90px);scrollbar-width:none}
+  .cats a{scroll-snap-align:start;flex:none;font:500 15px Urbanist,sans-serif;white-space:nowrap}
+  .cats a[aria-selected=true]{background:#fff;color:#1b1b1f;border-color:#fff}
+  .hint-m{display:none}@media(hover:none){.hint:not(.hint-m){display:none}.hint-m{display:block}}
+.hint{margin:14px 0 0 clamp(0px,6vw,90px);font-size:13px;color:#8a8a95}
+  </style>
+  <div class="cats" id="cats" role="tablist"></div>
+  <p class="hint" data-t="hint"></p><p class="hint hint-m" data-t="hintM"></p>
+ </div>
+</section>
+</div>
+<footer>© 2026 Isabelle Wendelin · <span data-t="role">Marketing &amp; Design</span></footer>
+
+<style>
+/* matt stil */
+.gl,.gw,.dkg,.dk,.rail,.hn{background:#101119;border:1px solid rgba(255,255,255,.08);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
+.btn.gl,.btn.dkg,.btn.dk,a.btn.gl,a.btn.dk{background:transparent;border:1px solid rgba(255,255,255,.22);color:#fff;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.btn.gl:hover,.btn.dkg:hover,.btn.dk:hover{background:#fff;color:#07080d;border-color:#fff}
+.hnav>.btn.dkg{background:#fff;color:#07080d;border-color:#fff}.hnav>.btn.dkg:hover{background:#e3e9ff}
+.enter.dkg{background:#fff;color:#07080d;border:0}.enter.dkg:hover{background:#e3e9ff}
+.enter b{background:#07080d;color:#fff}
+.hn{background:rgba(13,14,21,.85)}
+.lang button[aria-pressed=true]{background:#fff;color:#07080d;border-color:#fff}
+.iw{background:#181a25;border:1px solid rgba(255,255,255,.1)}
+.rail{background:#0d0e15}
+.rail .me{color:#fff}
+.cc,.pc,.sc{background:#0f1018;border:1px solid rgba(255,255,255,.07);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.cc:hover,.pc:hover,.sc:hover{transform:translateY(-6px);border-color:var(--c,#8b6bff);box-shadow:0 30px 70px -30px var(--c,#8b6bff)}
+.cb .btn,.pb .go{background:#07080d;border:1px solid rgba(255,255,255,.18);color:#fff}
+.cc:hover .cb .btn{background:#fff;color:#07080d}
+.sc{position:relative;overflow:hidden}
+.sc::after{content:"";position:absolute;left:24px;right:24px;bottom:0;height:2px;background:linear-gradient(90deg,#4f8bff,#8b6bff);transform:scaleX(.15);transform-origin:left;transition:transform .5s}
+.sc:hover::after{transform:scaleX(1)}
+.at,.contact{background:rgba(9,10,16,.72);border:1px solid rgba(255,255,255,.1)}
+.contact .btn{background:#fff;color:#07080d;border:0}.contact .btn:hover{background:#e3e9ff}
+.chips span{background:transparent;border:1px solid rgba(255,255,255,.16)}
+.it figcaption,.fc span{backdrop-filter:none;background:rgba(0,0,0,.4)}
+.page .dk{background:transparent}
+.cats a[aria-selected=true]{background:#fff;color:#07080d;border-color:#fff}
+.head h2::after{content:"";display:block;width:56px;height:2px;margin-top:18px;background:linear-gradient(90deg,#4f8bff,#8b6bff)}
+</style>
+<style>
+/* meny-hover */
+.hn.dkg,.hn.dkg:hover{background:rgba(13,14,21,.85);border-color:rgba(255,255,255,.08)}
+.hn ul a{position:relative;opacity:1;color:rgba(255,255,255,.78);transition:color .25s}
+.hn ul a::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;border-radius:2px;background:linear-gradient(90deg,#4f8bff,#8b6bff);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.hn ul a:hover,.hn ul a:focus-visible{color:#8fb0ff}
+.hn ul a:hover::after,.hn ul a:focus-visible::after{transform:scaleX(1)}
+.hn .lang button{transition:color .25s}
+.hn .lang button:hover{color:#8fb0ff;background:none}
+.hn .lang button[aria-pressed=true]:hover{color:#07080d;background:#fff}
+.hn .brand span:last-child{transition:color .25s}.hn .brand:hover span:last-child{color:#8fb0ff}
+</style>
+<style>
+/* responsivt */
+.btn.circ{min-height:0;padding:0;flex:none;aspect-ratio:1}
+.mbtn{display:none;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:transparent;color:#fff;cursor:pointer;place-items:center;flex:none}
+.mbtn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;transition:transform .3s}
+.mbtn[aria-expanded=true] svg{transform:rotate(90deg)}
+.mnav{position:absolute;z-index:25;left:14px;right:14px;top:84px;display:flex;flex-direction:column;padding:10px;border-radius:28px;background:#0d0e15;border:1px solid rgba(255,255,255,.1);box-shadow:0 30px 60px rgba(0,0,0,.6);animation:mn .3s cubic-bezier(.2,.8,.2,1)}
+.mnav[hidden]{display:none}
+@keyframes mn{from{opacity:0;transform:translateY(-8px)}}
+.mnav a{padding:14px 18px;font-size:20px;border-radius:18px;color:rgba(255,255,255,.85)}
+.mnav a:active,.mnav a:hover{color:#8fb0ff;background:rgba(255,255,255,.04)}
+.mnav .mtalk{margin-top:6px;display:flex;justify-content:space-between;align-items:center;background:#fff;color:#07080d;font-weight:600}
+.mnav .mtalk svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+@media(max-width:900px){.mbtn{display:grid}.hn{gap:8px;padding-right:6px}.hn .lang{margin-left:auto}.hn .lang button{min-width:38px;height:38px;font-size:13px}}
+/* banner */
+@media(max-height:820px){.shint{display:none}}
+@media(min-width:1600px){.fc{width:clamp(250px,15vw,310px)}.htxt h1{font-size:clamp(76px,4.6vw,92px)}}
+@media(max-height:700px){.hmark{top:13%}.hmark small{display:none}.htxt{bottom:6%}.hb{margin-top:16px}}
+@media(min-width:601px) and (max-width:1100px) and (orientation:portrait){.fc{width:30vw}.htxt h1{font-size:clamp(40px,7vw,64px)}}
+@media(max-width:600px){.htxt h1{font-size:clamp(34px,10vw,46px);line-height:1.05}}
+@media(max-width:380px){.hb .circ{width:44px;height:44px}.enter{font-size:15px}}
+/* kategorisida */
+@media(max-width:1000px){
+ .page .lead,.page .right,.page .line2{display:none}
+ .stage{display:flex;flex-direction:column;gap:0;margin-top:0;align-items:stretch}
+ .side{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"num cat ctrl" "num desc ctrl";align-items:center;column-gap:16px}
+ .num{grid-area:num;font-size:clamp(48px,12vw,72px);margin:0}
+ .cat{grid-area:cat;font-size:clamp(26px,6vw,40px);align-self:end}
+ .cdesc{grid-area:desc;margin-top:6px;white-space:normal;font-size:10px;max-width:none;align-self:start}
+ .side .ctrl{grid-area:ctrl;margin-top:0!important}
+ .stack{height:min(62svh,560px);margin-top:10px}
+ .it{width:min(78%,440px)}
+ .sv{position:relative;z-index:15;transform:none;right:auto;top:auto;bottom:auto;flex-direction:row;justify-content:center;margin-top:28px}.page .sv .btn{background:#1b1b1f}
+ .cats{margin-left:0;margin-top:20px}.hint{margin-left:0}
+}
+.page .side{position:relative;z-index:12}.stack{z-index:1;isolation:isolate}
+@media(max-width:1000px){.page .side{background:linear-gradient(#1b1b1f 75%,rgba(27,27,31,0));padding-bottom:14px}}
+@media(min-width:561px) and (max-width:1000px){.it{width:min(58%,400px)}}
+@media(max-width:560px){.side .ctrl .btn{width:44px;height:44px}.side{column-gap:12px}.it{width:84%}}
+/* kategorikort mobil */
+@media(max-width:560px){
+ .cg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .cc{border-radius:22px}.ct{aspect-ratio:1.05}.ct .art{transform:scale(.8)}
+ .cb{padding:14px 14px 16px}.cb h3{font-size:16px;line-height:1.15}.cb p{display:none}.cb small{font-size:12px}
+ .cb .btn{width:38px;height:38px;top:-19px;right:12px}.cb .btn svg{width:16px;height:16px}
+ .head{margin-bottom:26px}.band{padding:64px 0}
+ .svc{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sc{padding:20px 18px;border-radius:22px}.sc b{font-size:34px}.sc h3{font-size:17px;margin-top:12px}.sc p{font-size:13px}
+ .tool span{font-size:10.5px}
+ .proj{grid-template-columns:1fr}
+}
+</style>
+<style>
+/* platshållarkort + lightbox */
+.page .it{background-size:cover}
+.page .it::before{display:none}
+.page .it .art{position:absolute;inset:0;display:grid;place-items:center;transition:transform .5s}
+.page .it[aria-selected=true]:hover .art{transform:scale(1.04)}
+.page .it{container-type:size}
+.page .it .art img{position:relative;z-index:2;display:block;max-width:76cqw;max-height:64cqh;width:auto;height:auto;object-fit:contain;opacity:1;inset:auto;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.15);grid-area:1/1}
+.page .it .art img.b2{z-index:1;transform:translate(14px,-12px) rotate(5deg);opacity:.75;filter:brightness(.85)}
+.page .it .art{padding-bottom:7cqh}
+.page .it .tg{position:absolute;z-index:4;right:12px;top:12px;display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#fff;background:rgba(0,0,0,.35);padding:4px 10px;border-radius:99px}
+.page .it .tg svg{width:13px;height:13px;fill:none;stroke:#fff;stroke-width:2}
+.page .it .tg svg path:only-child{fill:#fff;stroke:none}
+.page .it .opn{position:absolute;z-index:4;right:12px;bottom:12px;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#07080d;background:#fff;padding:6px 8px 6px 14px;border-radius:99px;opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s}
+.page .it .opn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2}
+.page .it[aria-selected=true] .opn{opacity:1;transform:none}
+.page .it[aria-selected=true]{cursor:pointer}
+.page .it figcaption{bottom:12px;max-width:calc(100% - 130px)}
+.lb{position:fixed;inset:0;z-index:200;background:rgba(6,7,12,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:grid;place-items:center;padding:clamp(10px,3vw,40px);animation:lbin .35s cubic-bezier(.2,.8,.2,1)}
+.lb[hidden]{display:none}
+@keyframes lbin{from{opacity:0}}
+.lb-box{width:min(1100px,100%);max-height:100%;display:flex;flex-direction:column;gap:14px;animation:lbup .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes lbup{from{transform:translateY(20px) scale(.97)}}
+.lb-h{display:flex;align-items:center;gap:14px;color:#fff}
+.lb-h>div{flex:1}
+.lb-h small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#9d9da8}
+.lb-h h3{font-size:clamp(20px,2.4vw,28px);font-weight:500;margin-top:4px}
+#lbN{font-size:14px;color:#bdbdc6;white-space:nowrap}
+.lb-s{display:flex;align-items:center;gap:12px;min-height:0}
+.lb-m{position:relative;flex:1;height:min(72svh,720px);border-radius:16px;overflow:hidden;background:#111219}
+.lb-m img,.lb-m video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .6s}
+.lb-m video{opacity:1}
+.lb-m img.on{opacity:1}
+.lb-m.kb img.on{animation:kb 3s ease-out both}
+.lb-p{display:block;height:3px;border-radius:3px;background:rgba(255,255,255,.2);overflow:hidden}
+.lb-p[hidden]{display:none}
+.lb-p b{display:block;height:100%;width:0;background:#fff}
+.lb-d{display:flex;justify-content:center;gap:8px}
+.lb-d i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);cursor:pointer;transition:background .3s,transform .3s}
+.lb-d i.on{background:#fff;transform:scale(1.3)}
+.lb-nav[hidden]{display:none}
+@media(max-width:700px){.lb-s{position:relative}.lb-nav{position:absolute;z-index:3;top:50%;margin-top:-22px;width:44px!important;height:44px!important;background:rgba(6,7,12,.6)!important}#lbP{left:8px}#lbN2{right:8px}.lb-m{height:min(68svh,620px)}}
+</style>
+<script>
+{
+// Kontaktuppgifter: fyll i för att visa dem på sidan
+const CONTACT={email:'',linkedin:''};
+// Riktiga bilder: lägg filnamn i IMG, t.ex. IMG[0]=['reklam1.jpg','reklam2.jpg'] (index = kategori i listan nedan)
+const IMG={};
+// Verktyg: [förkortning, namn]
+const SP='M12 2.5l1 2.3 2.3 1-2.3 1L12 9.1l-1-2.3-2.3-1 2.3-1z';
+const TI={palette:'<path d="M12 3a9 9 0 0 0 0 18c1.1 0 1.6-.8 1.6-1.6 0-.8-.6-1.2-.6-2 0-.9.7-1.6 1.6-1.6H17a4 4 0 0 0 4-4c0-4.9-4-8.8-9-8.8z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7.2" r="1"/><circle cx="14.5" cy="7.2" r="1"/>',
+chat:'<path d="M4 5h16v11H9.5L5 20v-4H4z"/><path d="M12 7.6l.8 1.7 1.7.8-1.7.8-.8 1.7-.8-1.7-1.7-.8 1.7-.8z"/>',
+brush:'<path d="M17.5 3.5l3 3-8.5 8.5-3-3z"/><path d="M9 12c-2.2 0-4 1.6-4 3.8 0 1.4-.9 2.6-2 3.2 3.3 1 7.6-.2 8.5-3.5"/>',
+cut:'<circle cx="6" cy="6.5" r="2.8"/><circle cx="6" cy="17.5" r="2.8"/><path d="M8.3 8.2 20 18.5M8.3 15.8 20 5.5"/>',
+video:'<rect x="2.5" y="7" width="12.5" height="10" rx="2"/><path d="m15 10.5 6-3.5v10l-6-3.5"/><path d="M8.8 9.3l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z"/>',
+film:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 8h18M3 16h18M7.5 3v5M12 3v5M16.5 3v5M7.5 16v5M12 16v5M16.5 16v5"/><path d="m10.5 10.2 3.5 1.8-3.5 1.8z"/>'};
+// Verktyg: [ikon, namn] – "si:xxx" = varumärkesikon från Simple Icons, annars en egen symbol
+const TOOLS=[['palette','Adobe Creative Suite','#fa0f00'],['si:claude','Claude','#d97757'],['chat','ChatGPT'],['si:wordpress','WordPress','#3a9ad9'],['si:meta','Meta Ads','#0467df'],['si:googleads','Google Ads','#4285f4'],['brush','Canva','#00c4cc'],['cut','CapCut'],['video','Kling'],['film','Seedance']];
+
+const T={
+sv:{open:'Öppna',tV:'Video',tP:'sidor',works:'arbeten',hintM:'Svep upp eller ner – tryck på kortet i mitten för att öppna materialet.',eduT:"Utbildning",aboutX:["Jag arbetar som marknadsföringsspecialist på REIM Group Oy. Jag ansvarar för planeringen av marknadsföringen, producerar materialet och följer upp och analyserar resultaten.", "Mitt arbete syns i REIM Isännöintis sociala medier – innehållet är mitt verk. Jag har också skapat företagets webbplats och allt innehåll på den.", "Innan REIM samlade jag erfarenhet av design och innehållsproduktion genom praktikperioder och kortare arbetsuppdrag.", "Även utanför jobbet har jag alltid egna projekt på gång. Jag använder AI varje dag, både i arbetet och i mina egna projekt – i portfolion hittar du bland annat appar och videor som jag har gjort med hjälp av AI.", "Just nu söker jag ett extrajobb vid sidan av min heltidstjänst. Jag är särskilt intresserad av uppdrag där jag får producera innehåll och bygga egna lösningar med hjälp av AI."],edu:[["Haaga-Helia yrkeshögskola", "Tradenom – försäljning och visuell marknadsföring"], ["Inveon ammattikoulu", "Yrkesexamen i grafisk design"]],role:'Marknadsföring & Design',toolsT:'Verktyg',flip:'Klicka på kortet för att vända det',emailL:'E-post',see:'Se mina arbeten',scroll:'Scrolla',back:'Tillbaka',work:'Arbeten',talk:'Hör av dig',f1L:'Fokus',f1:'Marknadsföring & design',f2L:'Kanaler',f2:'Digitalt & print',f3L:'Språk',
+intro:'Jag skapar marknadsföring och design som syns – från strategi och kampanjer till färdigt material för alla kanaler.',
+blT:'Från idé till färdigt material',blP:'Reklam, video, sociala medier, annonser, webb och tryck – med ett tydligt visuellt uttryck.',blN:'kategorier för REIM',
+brK:'Eget projekt · App',klaratL:'En app för livspusslet – som gör vardagen lite lättare att få ihop.',klarat:'En app för livspusslet.',nikandra:'Ett roligt sätt att lära sig.',wip:'Pågår',c1:'Vardag',c2:'Lärande',
+reimT:'Arbeten för REIM',reimP:'Marknadsföring och design från idé till färdigt material – i digitala kanaler och i tryck.',topList:'Reklam\nVideo\nSoMe\nAnnonser',right:'Idé\nDesign\nEffekt',br:'Material\nför\nREIM',
+sample:'Exempelbilder – byts mot riktiga arbeten',hint:'Scrolla, dra eller använd pilarna – klicka på kortet i mitten för att öppna materialet.',ex:'Exempel',
+ownT:'Egna projekt',ownP:'Idéer jag driver själv – från koncept till färdig produkt.',services:'Tjänster',svcP:'Det här kan jag hjälpa till med.',
+aboutT:'Om mig',aboutP:'Jag arbetar med marknadsföring och design – från strategi och kampanjer till det visuella uttrycket. Jag gillar när en tydlig idé blir till material som både ser bra ut och ger resultat.',
+ctaT:'Låt oss skapa något tillsammans.',ctaP:'Har du ett projekt, en kampanj eller en idé? Hör av dig så pratar vi.',soon:'Kontaktuppgifter kommer snart.',
+reim:[['Reklam','Annonskoncept och reklam för olika kanaler'],['Reklamvideor','Korta videor för reklam och sociala medier'],['Sociala medier','Innehåll och inlägg för företagets kanaler'],['Meta Ads','Kampanjer på Facebook och Instagram'],['Google Ads','Sök- och displayannonsering'],['Webbplats','Företagets webbplats'],['Broschyrer & tryck','Broschyrer och annat tryckt material'],['Dokument & presentationer','Mallar, dokument och presentationer'],['Brandbok','Riktlinjer för färger, typsnitt och tonalitet']],
+svc:[['Varumärke & identitet','Brandbok, visuell identitet och riktlinjer.'],['Digital marknadsföring','Meta Ads, Google Ads och sociala medier.'],['Video & innehåll','Reklamvideor och innehåll för kanalerna.'],['Print & presentationer','Broschyrer, dokument och presentationer.'],['Webb','Webbplatser som är tydliga och lätta att använda.']]},
+fi:{open:'Avaa',tV:'Video',tP:'sivua',works:'työtä',hintM:'Pyyhkäise ylös tai alas – avaa materiaali napauttamalla keskimmäistä korttia.',eduT:"Koulutus",aboutX:["Työskentelen markkinointiasiantuntijana REIM Group Oy:ssä. Vastaan markkinoinnin suunnittelusta, tuotan materiaalit sekä seuraan ja analysoin tuloksia.", "Työni näkyy REIM Isännöinnin somekanavissa – sisällöt ovat minun käsialaani. Olen myös luonut yrityksen verkkosivut ja niiden sisällöt.", "Ennen REIMiä kerrytin kokemusta suunnittelusta ja sisällöntuotannosta harjoitteluissa ja lyhyemmissä työtehtävissä.", "Myös työn ulkopuolella minulla on aina omia projekteja käynnissä. Käytän tekoälyä päivittäin sekä työssäni että omissa hankkeissani – portfoliostani löytyy muun muassa tekoälyn avulla tekemiäni sovelluksia ja videoita.", "Etsin parhaillaan sivutyötä kokopäivätyöni rinnalle. Minua kiinnostavat erityisesti tehtävät, joissa pääsen tuottamaan sisältöä ja rakentamaan omia ratkaisuja tekoälyn avulla."],edu:[["Haaga-Helia ammattikorkeakoulu", "Tradenomi – myynti ja visuaalinen markkinointi"], ["Inveon ammattikoulu", "Ammatillinen perustutkinto – graafinen suunnittelu"]],role:'Markkinointi & Suunnittelu',toolsT:'Työkalut',flip:'Käännä kortti klikkaamalla',emailL:'Sähköposti',see:'Katso työni',scroll:'Vieritä',back:'Takaisin',work:'Työt',talk:'Jutellaan',f1L:'Fokus',f1:'Markkinointi & suunnittelu',f2L:'Kanavat',f2:'Digi & painotuotteet',f3L:'Kieli',
+intro:'Teen markkinointia ja suunnittelua, joka näkyy – strategiasta ja kampanjoista valmiiseen materiaaliin kaikkiin kanaviin.',
+blT:'Ideasta valmiiksi materiaaliksi',blP:'Mainokset, video, some, mainonta, verkkosivut ja painotuotteet – selkeällä visuaalisella ilmeellä.',blN:'kategoriaa REIMille',
+brK:'Oma projekti · Sovellus',klaratL:'Sovellus arjen palapeliin – helpottaa arjen kokoamista.',klarat:'Sovellus arjen palapeliin.',nikandra:'Hauska tapa oppia.',wip:'Työn alla',c1:'Arki',c2:'Oppiminen',
+reimT:'Työt REIMille',reimP:'Markkinointia ja suunnittelua ideasta valmiiksi materiaaliksi – digitaalisesti ja painettuna.',topList:'Mainokset\nVideo\nSome\nMainonta',right:'Idea\nDesign\nVaikutus',br:'Materiaalia\nREIMille',
+sample:'Esimerkkikuvat – vaihdetaan oikeisiin töihin',hint:'Selaa vierittämällä, vetämällä tai nuolilla – avaa materiaali klikkaamalla keskimmäistä korttia.',ex:'Esimerkki',
+ownT:'Omat projektit',ownP:'Ideoita, joita vien eteenpäin itse – konseptista valmiiksi tuotteeksi.',services:'Palvelut',svcP:'Näissä voin auttaa.',
+aboutT:'Minusta',aboutP:'Teen markkinointia ja suunnittelua – strategiasta ja kampanjoista visuaaliseen ilmeeseen. Pidän siitä, kun selkeä idea muuttuu materiaaliksi, joka näyttää hyvältä ja tuottaa tulosta.',
+ctaT:'Luodaan jotain yhdessä.',ctaP:'Onko sinulla projekti, kampanja tai idea? Ota yhteyttä, niin jutellaan.',soon:'Yhteystiedot tulossa pian.',
+reim:[['Mainokset','Mainoskonseptit ja mainokset eri kanaviin'],['Mainosvideot','Lyhyet videot mainontaan ja someen'],['Some','Sisältöä ja julkaisuja yrityksen kanaviin'],['Meta Ads','Kampanjat Facebookissa ja Instagramissa'],['Google Ads','Haku- ja display-mainonta'],['Verkkosivut','Yrityksen verkkosivut'],['Esitteet','Esitteet ja muut painotuotteet'],['Dokumentit & esitykset','Asiakirjapohjat, dokumentit ja esitykset'],['Brändikirja','Ohjeet väreille, fonteille ja äänensävylle']],
+svc:[['Brändi ja ilme','Brändikirja, visuaalinen ilme ja ohjeistus.'],['Digitaalinen markkinointi','Meta Ads, Google Ads ja some.'],['Video ja sisältö','Mainosvideot ja sisältö kanaviin.'],['Painotuotteet ja esitykset','Esitteet, dokumentit ja esitykset.'],['Verkkosivut','Selkeät ja helppokäyttöiset sivustot.']]},
+en:{open:'Open',tV:'Video',tP:'pages',works:'pieces',hintM:'Swipe up or down – tap the centre card to open the material.',eduT:"Education",aboutX:["I work as a Marketing Specialist at REIM Group Oy. I’m responsible for marketing planning, produce the materials, and track and analyse the results.", "You can see my work on REIM Isännöinti’s social media channels – the content is all mine. I also built the company’s website and wrote its content.", "Before REIM, I gained experience in design and content production through internships and shorter assignments.", "Outside of work, I always have projects of my own on the go. I use AI every day, both at work and in my own projects – my portfolio includes apps and videos I’ve made with the help of AI.", "I’m currently looking for a side job alongside my full-time role. I’m especially interested in work where I can create content and build my own solutions with AI."],edu:[["Haaga-Helia University of Applied Sciences", "Bachelor of Business Administration – Sales and Visual Marketing"], ["Inveon Vocational College", "Vocational qualification in graphic design"]],role:'Marketing & Design',toolsT:'Tools',flip:'Click the card to flip it',emailL:'Email',see:'See my work',scroll:'Scroll',back:'Back',work:'Work',talk:'Let’s talk',f1L:'Focus',f1:'Marketing & design',f2L:'Channels',f2:'Digital & print',f3L:'Language',
+intro:'I create marketing and design that gets noticed – from strategy and campaigns to finished material for every channel.',
+blT:'From idea to finished material',blP:'Ads, video, social media, paid campaigns, web and print – with a clear visual identity.',blN:'categories for REIM',
+brK:'Own project · App',klaratL:'An app for juggling everyday life – making the pieces fit a little easier.',klarat:'An app for juggling everyday life.',nikandra:'A fun way to learn.',wip:'In progress',c1:'Everyday life',c2:'Learning',
+reimT:'Work for REIM',reimP:'Marketing and design from idea to finished material – across digital channels and print.',topList:'Ads\nVideo\nSocial\nCampaigns',right:'Idea\nDesign\nImpact',br:'Material\nfor\nREIM',
+sample:'Sample images – to be replaced with real work',hint:'Scroll, drag or use the arrows – click the centre card to open the material.',ex:'Sample',
+ownT:'Own projects',ownP:'Ideas I’m building myself – from concept to finished product.',services:'Services',svcP:'Here’s how I can help.',
+aboutT:'About me',aboutP:'I work across marketing and design – from strategy and campaigns to visual identity. I love turning a clear idea into material that looks good and gets results.',
+ctaT:'Let’s create something together.',ctaP:'Got a project, a campaign or an idea? Get in touch and let’s talk.',soon:'Contact details coming soon.',
+reim:[['Advertising','Ad concepts and advertising across channels'],['Ad videos','Short videos for ads and social media'],['Social media','Content and posts for the company’s channels'],['Meta Ads','Campaigns on Facebook and Instagram'],['Google Ads','Search and display advertising'],['Website','The company website'],['Brochures & print','Brochures and other printed material'],['Docs & presentations','Templates, documents and presentations'],['Brand book','Guidelines for colours, typefaces and tone']],
+svc:[['Branding & identity','Brand book, visual identity and guidelines.'],['Digital marketing','Meta Ads, Google Ads and social media.'],['Video & content','Ad videos and content for your channels.'],['Print & presentations','Brochures, documents and presentations.'],['Web','Websites that are clear and easy to use.']]}
+};
+
+const $=s=>document.querySelector(s);
+const BG=['#46557f,#a7a6cf 60%,#f6caa6','#231c6b,#7c6ad8','#f6caa6,#e7b8b0 50%,#8d8fc4','#1d1f3a,#46557f','#dfe2ef,#a7a6cf','#7c6ad8,#ffb48a'];
+const W='rgba(255,255,255,';
+const bars=(n,w=[80,60,70])=>Array.from({length:n},(_,i)=>`<i style="display:block;height:9px;border-radius:5px;background:${W}.75);width:${w[i%3]}%;margin-top:9px"></i>`).join('');
+const box=(st,inner)=>`<div style="background:${W}.2);border:1px solid ${W}.6);border-radius:12px;${st}">${inner}</div>`;
+const ART=[
+ i=>box('width:62%;padding:7%',`<i style="display:block;height:26px;border-radius:6px;background:#fff;width:${70+i*5}%"></i><i style="display:block;height:26px;border-radius:6px;background:#fff;width:50%;margin-top:10px"></i><span style="display:inline-block;margin-top:18px;padding:7px 18px;border-radius:99px;background:#ffb48a"></span>`),
+ i=>`<div style="width:64%;aspect-ratio:16/9;border-radius:12px;background:${W}.15);border:1px solid ${W}.5);display:grid;place-items:center;position:relative"><span style="width:64px;height:64px;border-radius:50%;background:${W}.85);display:grid;place-items:center"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#231c6b"/></svg></span><i style="position:absolute;left:6%;right:6%;bottom:9%;height:4px;border-radius:4px;background:${W}.35)"><b style="display:block;height:100%;width:${25+i*15}%;background:#fff;border-radius:4px"></b></i></div>`,
+ i=>`<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:52%">${Array.from({length:9},(_,k)=>`<i style="aspect-ratio:1;border-radius:8px;background:${W}${.25+((k+i)%4)*.17})"></i>`).join('')}</div>`,
+ i=>`<div style="width:30%;aspect-ratio:.52;border:5px solid #1d1f3a;border-radius:22px;background:${W}.25);padding:8%"><div style="height:52%;border-radius:8px;background:linear-gradient(140deg,#ffb48a,#7c6ad8)"></div>${bars(3)}</div>`,
+ i=>box('width:64%;padding:6%',`<div style="height:34px;border-radius:99px;background:#fff;margin-bottom:14px"></div>${[0,1,2].map(k=>`<i style="display:block;height:10px;width:${50+k*8}%;border-radius:5px;background:#c9d3ff;margin-top:14px"></i><i style="display:block;height:7px;width:85%;border-radius:5px;background:${W}.6);margin-top:6px"></i>`).join('')}`),
+ i=>box('width:70%;overflow:hidden',`<div style="padding:8px 10px;display:flex;gap:5px;border-bottom:1px solid ${W}.4)">${'<i style="width:9px;height:9px;border-radius:50%;background:#fff;display:block"></i>'.repeat(3)}</div><div style="padding:6%"><div style="height:70px;border-radius:8px;background:linear-gradient(120deg,${W}.8),#ffb48a)"></div>${bars(2)}</div>`),
+ i=>`<div style="display:flex;width:66%;aspect-ratio:1.5;transform:rotate(${i%2?-4:4}deg)">${[0,1,2].map(k=>`<div style="flex:1;background:${W}${.9-k*.15});padding:5%;transform:skewY(${k==1?-4:4}deg);box-shadow:0 10px 20px rgba(0,0,0,.2)"><i style="display:block;height:40%;border-radius:4px;background:linear-gradient(140deg,#231c6b,#ffb48a)"></i><i style="display:block;height:6px;border-radius:3px;background:#c9cbe0;margin-top:12%"></i><i style="display:block;height:6px;width:70%;border-radius:3px;background:#c9cbe0;margin-top:8%"></i></div>`).join('')}</div>`,
+ i=>`<div style="width:66%;aspect-ratio:16/9;background:#fff;border-radius:8px;padding:5%;display:flex;flex-direction:column"><i style="display:block;height:14px;width:55%;border-radius:4px;background:#231c6b"></i><div style="flex:1;display:flex;align-items:flex-end;gap:8%;padding-top:6%">${[40,65,50,85,70].map((h,k)=>`<i style="flex:1;height:${(h+i*7)%100||30}%;border-radius:4px 4px 0 0;background:${k%2?'#ffb48a':'#7c6ad8'}"></i>`).join('')}</div></div>`,
+ i=>box('width:62%;padding:6%',`<div style="display:flex;gap:8px">${['#231c6b','#7c6ad8','#ffb48a','#fff'].map(c=>`<i style="flex:1;aspect-ratio:1;border-radius:50%;background:${c}"></i>`).join('')}</div><div style="font:500 54px/1 Urbanist,sans-serif;color:#fff;margin-top:16px">Aa</div>${bars(2)}`)
+];
+
+const DATA=[[["Etsitkö isännöitsijää? – lehtimainos",["m/na36.webp"],1],["REIM Oulu – lehtimainos",["m/ads020.webp"],0.704],["Emme tee taikatemppuja – REIM Jyväskylä",["m/ads021.webp"],0.676],["Riittävän suuri hoitamaan",["m/ads022.webp","m/ads023.webp"],1.686],["REIM Lappeenranta – lehtimainos",["m/ads024.webp"],1.408],["REIM Kymi – uudet toimitilat",["m/ads025.webp"],1.399],["REIM Jyväskylä – mainossarja",["m/ads026.webp","m/ads027.webp","m/ads028.webp"],1.492],["Isännöintiä kiinteistön elinkaarelle",["m/na50.webp"],0.8],["REIM Hämeenlinna – 60 vuotta",["m/ads030.webp"],0.666],["Suosittele REIMiä",["m/ads031.webp"],0.707]],[["REIM Isännöinti – mainosvideo",["v/mainosvideo.jpg"],1,"v/mainosvideo.mp4"],["Helposti tavoitettavissa",["v/helposti.jpg"],1,"v/helposti.mp4"],["Hyvää asumista Hämeenlinnassa",["v/hameenlinna.jpg"],1,"v/hameenlinna.mp4"]],[["REIM kertoo – kunnossapitotarveselvitys",["m/some014.webp","m/some015.webp","m/some016.webp","m/some017.webp"],1.0],["REIM toivottaa hyvää syksyä",["m/some035.webp"],1.0],["REIM Tarkka – palvelu pienille taloyhtiöille",["m/some036.webp","m/some037.webp","m/some038.webp"],1.0],["Rekry – kirjanpitäjä Porvooseen",["m/some044.webp","m/some045.webp","m/some046.webp"],1.0],["Rekry – sovelluskehittäjä",["m/some047.webp","m/some048.webp","m/some049.webp"],1.0],["Rekry – kirjanpitäjä Espooseen",["m/some105.webp","m/some106.webp","m/some107.webp","m/some108.webp"],1.0],["Rekry – tekninen isännöitsijä Tampereelle",["m/some113.webp","m/some114.webp","m/some115.webp"],1.0]],[["REIM Tarkka – 189 €/kk -karuselli",["m/meta050.webp"],1.0],["REIM Joensuu – karuselli",["m/meta053.webp","m/meta054.webp","m/meta055.webp"],1.0],["REIM Tampere – Hyvin hoidettu koti (story)",["m/meta056.webp"],0.566]],[["REIM Tarkka – 300×600",["m/google069.webp"],0.5],["Siitä asti kun muutat sisään – 250×250",["m/google070.webp"],1.0],["Hyvä asukas – 250×250",["m/google072.webp","m/google073.webp"],1.0],["REIM Joensuu – 300×250",["m/google074.webp"],1.199],["REIM Tarkka – 970×250",["m/google076.webp"],3.877],["Taloyhtiön hallinto haltuun – 970×250",["m/google077.webp"],3.877],["Helppoa pienen taloyhtiön hallintoa – 300×250",["m/google078.webp"],1.199],["REIM Tarkka – 300×250 vaalea",["m/google080.webp"],1.199],["REIM Tampere – 728×243",["m/google099.webp","m/google100.webp","m/google101.webp"],3.0]],[["Etusivu",["m/web180.webp","m/web181.webp"],1.601],["Palvelut taloyhtiölle",["m/web182.webp"],1.601],["Isännöinti",["m/web183.webp"],1.601],["Tekniikka",["m/web184.webp"],1.601],["Asukkaille",["m/web185.webp"],1.601],["Hallitukselle",["m/web186.webp"],1.601],["Ajankohtaista",["m/web188.webp"],1.601],["Mobiilinäkymä",["m/web190.webp","m/web191.webp","m/web192.webp","m/web193.webp"],0.532]],[["REIM kalenteri 2026",["m/print116.webp","m/print117.webp","m/print118.webp","m/print119.webp"],1.412],["REIM Tarkka – palveluesite",["m/np44.webp","m/np45.webp","m/np46.webp","m/np47.webp","m/np48.webp"],0.707],["REIM Oulu – esite, versio A",["m/np51.webp"],1],["REIM Oulu – esite",["m/print125.webp"],0.707],["Messuflyer Oulu",["m/print126.webp","m/print127.webp"],0.707],["Jouluterveiset Oulu – versio B",["m/np01.webp","m/np02.webp","m/np03.webp","m/np04.webp"],1],["Kierrätys – asukastiedote",["m/np39.webp","m/np40.webp","m/np41.webp","m/np42.webp","m/np43.webp"],1],["Jouluterveiset Oulu",["m/print128.webp","m/print129.webp"],0.707],["REIM esite – taitettu",["m/print130.webp","m/print131.webp"],2.0],["Kesäkukka-arvonta – messulomake",["m/print133.webp"],0.707],["Suorakirje – REIM Hämeenlinna",["m/print135.webp"],0.707],["Ovitarra – Isännöi tätä kiinteistöä",["m/print171.webp"],1.499],["Rmappi-esite",["m/print174.webp","m/print175.webp"],0.707],["Palveluesite – Paikallinen kumppani",["m/print176.webp","m/print177.webp","m/print178.webp"],0.704]],[["REIM myyntiesitys",["m/nd05.webp","m/nd06.webp","m/nd07.webp","m/nd08.webp","m/nd09.webp","m/nd10.webp","m/nd11.webp","m/nd12.webp","m/nd13.webp","m/nd14.webp"],1],["Tietoturva ja hyvä hallitustyöskentely",["m/nd15.webp","m/nd16.webp","m/nd17.webp","m/nd18.webp","m/nd19.webp","m/nd20.webp","m/nd21.webp","m/nd22.webp","m/nd23.webp","m/nd24.webp","m/nd25.webp","m/nd26.webp","m/nd27.webp","m/nd28.webp","m/nd29.webp","m/nd30.webp","m/nd31.webp","m/nd32.webp","m/nd33.webp","m/nd34.webp","m/nd35.webp"],1],["Tarjouspresentaatio",["m/docs143.webp","m/docs144.webp","m/docs145.webp"],1.774],["REIM Toimisto – palvelukuvaus",["m/docs149.webp","m/docs150.webp"],0.707],["Yhteistyöehdotus isännöintipalveluista",["m/docs153.webp","m/docs154.webp"],0.707],["Arvi-sertifikaatti – tiedote",["m/docs157.webp"],1.412],["Henkilökuvaus – pohja",["m/docs159.webp","m/docs160.webp"],0.707]],[["Brändikirja – kansi",["m/brand001.webp"],1.774],["Yrityksemme",["m/brand002.webp"],1.774],["Brändimme",["m/brand003.webp"],1.774],["Brändin äänensävy",["m/brand004.webp"],1.774],["Arvoympäristö",["m/brand005.webp"],1.774],["Kohderyhmä",["m/brand006.webp"],1.774],["Graafinen ohjeisto",["m/brand007.webp"],1.774],["Johdanto",["m/brand008.webp"],1.774],["Tunnus & suoja-alue",["m/brand009.webp"],1.774],["Värit",["m/brand010.webp"],1.774],["Kuvamaailma",["m/brand011.webp"],1.774],["Aineistomallit",["m/brand012.webp"],1.774],["Osaavissa käsissä",["m/brand013.webp"],1.774],["Tietokoneen taustakuva",["m/nb49.webp"],1]]];
+const COVER=["m/na50.webp", "v/hameenlinna.jpg", "m/some014.webp", "m/meta050.webp", "m/google069.webp", "m/web180.webp", "m/np51.webp", "m/nd05.webp", "m/brand001.webp"];
+// Riktiga videor: lägg mp4-fil per objekt, t.ex. VID["1-0"]="m/video.mp4" (kategori-objekt)
+const VID={};
+let lang='sv',ci=0,pos=0,N=5;
+const COL=[['#ff4f8b','#ff9a7a'],['#3b5bff','#00c2ff'],['#7c4dff','#d26bff'],['#1877f2','#7fb2ff'],['#00a86b','#7be0b5'],['#ff8a3d','#ffd166'],['#e0457b','#7c4dff'],['#14b8a6','#3b5bff'],['#231c6b','#ff7aa8']];
+const SLUG=['reklam','video','some','meta','google','webb','tryck','dokument','brandbok'];
+const grad=(c,k=0)=>k%2?`linear-gradient(${150+k*20}deg,#15161f,${COL[c][0]} 70%)`:`linear-gradient(${140+k*25}deg,${COL[c][0]},${COL[c][1]})`;
+function renderStack(){
+ const d=T[lang],el=$('#stack'),L=DATA[ci];N=L.length;
+ el.innerHTML=L.map(([t,fs],k)=>{
+  const isV=ci==1||!!DATA[ci][k][3],n=fs.length;
+  const tag=isV?`<span class="tg"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>${d.tV}</span>`:n>1?`<span class="tg"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="M19 7v10M22 9v6"/></svg>${n} ${d.tP}</span>`:'';
+  return `<figure class="it" role="option" data-k="${k}" style="background:${grad(ci,k)}"><i class="sh"></i><div class="art"><img src="${fs[0]}" alt="" loading="${k<3||k>N-3?'eager':'lazy'}">${n>1?`<img class="b2" src="${fs[1]}" alt="" loading="lazy">`:''}</div>${tag}<span class="opn">${d.open}<svg viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></span><figcaption>${t.replace(/[<&]/g,'')}</figcaption></figure>`}).join('');
+ $('#cnt').textContent=N+' '+d.works;
+ place();
+}
+/* öppna material */
+const lb=$('#lb');let lbI=0,lbF=[],lbT=0,lbV=false;
+function lbShow(j){
+ lbI=(j+lbF.length)%lbF.length;
+ lb.querySelectorAll('.lb-m img').forEach((m,i)=>m.classList.toggle('on',i==lbI));
+ lb.querySelectorAll('.lb-d i').forEach((m,i)=>m.classList.toggle('on',i==lbI));
+ $('#lbN').textContent=lbF.length>1?(lbI+1)+' / '+lbF.length:'';
+ const p=lb.querySelector('.lb-p b');if(p){const dur=lbF.length>1?2600:6000;p.style.transition='none';p.style.width=(lbI/lbF.length*100)+'%';requestAnimationFrame(()=>requestAnimationFrame(()=>{p.style.transition=`width ${dur}ms linear`;p.style.width=((lbI+1)/lbF.length*100)+'%'}))}
+}
+function openLB(k){
+ const [t,fs,,vid]=DATA[ci][k];lbF=fs;lbV=ci==1||!!vid;
+ $('#lbT').textContent=t;
+ $('#lbC').textContent=T[lang].reim[ci][0];
+ lb.querySelector('.lb-m').innerHTML=vid?`<video src="${vid}" controls autoplay playsinline></video>`:fs.map(f=>`<img src="${f}" alt="">`).join('');
+ lb.querySelector('.lb-m').classList.toggle('kb',lbV&&!vid);
+ lb.querySelector('.lb-d').innerHTML=fs.length>1&&!vid?fs.map((_,i)=>`<i data-i="${i}"></i>`).join(''):'';
+ lb.querySelector('.lb-p').hidden=!lbV||!!vid;
+ lb.querySelectorAll('.lb-nav').forEach(b=>b.hidden=fs.length<2||!!vid);
+ lb.hidden=false;lbShow(0);
+ clearInterval(lbT);if(lbV&&!vid&&!RM)lbT=setInterval(()=>lbShow(lbI+1),fs.length>1?2600:6000);
+ $('#lbX').focus({preventScroll:true});
+}
+function closeLB(){if(lb.hidden)return;clearInterval(lbT);lb.hidden=true;lb.querySelector('.lb-m').innerHTML='';$('#stack').focus({preventScroll:true})}
+$('#lbX').onclick=closeLB;
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB();const d=e.target.closest('.lb-d i');if(d){clearInterval(lbT);lbShow(+d.dataset.i)}});
+$('#lbP').onclick=()=>{clearInterval(lbT);lbShow(lbI-1)};$('#lbN2').onclick=()=>{clearInterval(lbT);lbShow(lbI+1)};
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key=='Escape'){e.stopImmediatePropagation();closeLB()}if(e.key=='ArrowRight'){clearInterval(lbT);lbShow(lbI+1)}if(e.key=='ArrowLeft'){clearInterval(lbT);lbShow(lbI-1)}},true);
+let lx=null;lb.addEventListener('touchstart',e=>{lx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(lx==null)return;const dx=e.changedTouches[0].clientX-lx;lx=null;if(Math.abs(dx)>40&&lbF.length>1){clearInterval(lbT);lbShow(lbI+(dx<0?1:-1))}},{passive:true});
+const stopPlay=()=>{},schedPlay=()=>{};
+const TB={ty:[0,62,102,130],rx:[0,32,50,60],sc:[1,.88,.78,.7],tz:[0,80,160,240],bl:[0,1.5,3,4.5],br:[1,.8,.6,.45]};
+const lt=(t,a)=>{const i=Math.min(2,Math.floor(a)),f=Math.min(1,a-i);return t[i]+(t[i+1]-t[i])*f};
+function place(){
+ document.querySelectorAll('.it').forEach((e,k)=>{
+  let o=((k-pos)%N+N)%N; if(o>N/2)o-=N;
+  const a=Math.abs(o),s=Math.sign(o);
+  e.style.transform=`translate(-50%,-50%) translateY(${s*lt(TB.ty,a)}%) translateZ(${-lt(TB.tz,a)}px) rotateX(${-s*lt(TB.rx,a)}deg) scale(${lt(TB.sc,a)})`;
+  e.style.zIndex=20-Math.round(a*4); e.style.opacity=a<=2?1:Math.max(0,1-(a-2)*2.2);
+  const sh=e.querySelector('.sh');if(sh)sh.style.opacity=(1-lt(TB.br,a)).toFixed(3);
+  e.setAttribute('aria-selected',a<.5);
+ });
+ if(!st.classList.contains('drag'))schedPlay();else stopPlay();
+}
+const norm=v=>((v%N)+N)%N;
+function snap(t){st.classList.remove('drag');pos=norm(Math.round(t));place();}
+function step(n){snap(Math.round(pos)+n);}
+function setCat(i){
+ ci=(i+9)%9;pos=0;const d=T[lang];
+ $('#num').textContent=String(ci+1).padStart(2,'0');
+ $('#cat').textContent=d.reim[ci][0];
+ $('#cdesc').textContent=d.reim[ci][1].split(' ').reduce((a,w)=>{const l=a[a.length-1];l&&l.length+w.length<16?a[a.length-1]=l+' '+w:a.push(w);return a},[]).join('\n');
+ document.querySelectorAll('#cats a').forEach((b,k)=>b.setAttribute('aria-selected',k==ci));
+ renderStack();
+}
+/* hero fan */
+const fan=$('#fan');let pT=0,pS=0,cT=8,cS=8,raf=0;
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ease=t=>t<.5?2*t*t:1-(-2*t+2)**2/2;
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function renderFan(){
+ const d=T[lang];
+ fan.innerHTML=SLUG.map((sl,k)=>`<button class="fc" data-k="${k}" style="background:${grad(k)}" aria-label="${d.reim[k][0]}"><img src="${COVER[k]}" alt=""><span>${d.reim[k][0]}</span></button>`).join('');
+ layout();
+}
+function layout(){
+ const p=RM?.5:pS,f=RM?1:.18+.82*ease(clamp(p/.45)),spin=RM?0:Math.max(0,(p-.5)/.5)*3;
+ const c=cS+spin,sp=Math.min(innerWidth*(innerWidth<600?.27:.165),250);
+ let best=0,bd=9;
+ fan.querySelectorAll('.fc').forEach((e,k)=>{
+  let o=((k-c)%9+9)%9;if(o>4.5)o-=9;const a=Math.abs(o);
+  if(a<bd){bd=a;best=k}
+  const x=o*sp*f*(1-.05*a)+o*10*(1-f),y=a*a*8*f+(1-f)*a*3,ry=-o*20*f,rz=o*(2.5*(1-f)+5*f),z=-a*150*f,sc=(a<1?1+.14*(1-a)*f:1)-a*.07*f-(1-f)*.06;
+  e.style.transform=`translate(-50%,-50%) translate3d(${x}px,${y}px,${z}px) rotateY(${ry}deg) rotateZ(${rz}deg) scale(${sc})`;
+  e.style.zIndex=50-Math.round(a*5);
+  e.style.opacity=a>3.6?0:a>2.6?(3.6-a)*.6*f+.0:1;
+  e.style.filter=a<.5?'none':`brightness(${1-Math.min(a,3)*.14*f})`;
+ });
+ const d=T[lang];$('#hcat').textContent=d.reim[best][0];$('#hbg').style.backgroundColor=COL[best][0];
+ $('#shint').style.opacity=.55*(1-clamp(p*6));
+ fan.dataset.best=best;
+}
+function loop(){pS+=(pT-pS)*.12;cS+=(cT-cS)*.12;layout();raf=(Math.abs(pT-pS)>.0005||Math.abs(cT-cS)>.001)?requestAnimationFrame(loop):0}
+const kick=()=>{if(!raf)raf=requestAnimationFrame(loop)};
+const hero=$('#start');
+const abImg=$('#abImg');
+function onScroll(){const r=hero.getBoundingClientRect(),t=hero.offsetHeight-innerHeight;pT=clamp(-r.top/Math.max(t,1));kick();if(!RM){const q=abImg.parentNode.getBoundingClientRect();if(q.bottom>0&&q.top<innerHeight){const v=clamp((q.top+q.height/2-innerHeight/2)/innerHeight,-1,1);abImg.style.transform=`translateY(${v*-6}%) scale(1.02)`}}}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',()=>{layout()});
+$('#hp').onclick=()=>{cT=Math.round(cT)-1;kick()};$('#hn').onclick=()=>{cT=Math.round(cT)+1;kick()};
+let fx=null,fm=false;
+fan.addEventListener('pointerdown',e=>{fx=e.clientX;fm=false});
+addEventListener('pointerup',e=>{if(fx==null)return;const dx=e.clientX-fx;fx=null;if(Math.abs(dx)>30){fm=true;cT=Math.round(cT)+(dx<0?1:-1);kick();setTimeout(()=>fm=false,60)}});
+fan.addEventListener('click',e=>{const b=e.target.closest('.fc');if(!b||fm)return;const k=+b.dataset.k,c=cS+(RM?0:Math.max(0,(pS-.5)/.5)*3);let o=((k-c)%9+9)%9;if(o>4.5)o-=9;if(Math.abs(o)<.5)location.hash=SLUG[k];else{cT+=Math.round(o);kick()}});
+/* grid */
+function renderGrid(){
+ const d=T[lang];
+ $('#cg').innerHTML=d.reim.map((r,k)=>`<a class="cc gw reveal" style="--c:${COL[k][0]}" href="#${SLUG[k]}"><div class="ct" style="background:${grad(k)}"><img src="${COVER[k]}" alt="" loading="lazy"><em>${DATA[k].length}</em></div><div class="cb"><span class="btn circ gl"><svg viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></span><small>${String(k+1).padStart(2,'0')}</small><h3>${r[0]}</h3><p>${r[1]}</p></div></a>`).join('');
+ document.querySelectorAll('.reveal').forEach(e=>ro.observe(e));
+}
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+/* router */
+const page=$('#page');let lastY=0;
+function route(){
+ const k=SLUG.indexOf(location.hash.slice(1));
+ if(k>=0){if(page.hidden){lastY=scrollY;page.hidden=false;document.body.style.overflow='hidden'}setCat(k);page.scrollTop=0;$('#stack').focus({preventScroll:true})}
+ else if(!page.hidden){closeLB();page.hidden=true;document.body.style.overflow='';if(location.hash=='#arbeten')$('#arbeten').scrollIntoView({behavior:'instant'})}
+}
+addEventListener('hashchange',route);
+const mb=$('#mbtn'),mn=$('#mnav');const mset=o=>{mn.hidden=!o;mb.setAttribute('aria-expanded',o)};
+mb.onclick=()=>mset(mn.hidden);mn.addEventListener('click',e=>{if(e.target.closest('a'))mset(false)});
+addEventListener('scroll',()=>{if(!mn.hidden&&scrollY>innerHeight*.5)mset(false)},{passive:true});
+const bc=$('#bc');bc.onclick=()=>bc.classList.toggle('flip');
+$('#mail').addEventListener('click',e=>{e.preventDefault();bc.classList.add('flip');bc.scrollIntoView({block:'center',behavior:RM?'auto':'smooth'})});
+bc.addEventListener('pointermove',e=>{if(RM)return;const r=bc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;bc.style.transform=`rotateX(${(.5-y)*14}deg) rotateY(${(x-.5)*18}deg)`;bc.style.setProperty('--mx',x*100+'%');bc.style.setProperty('--my',y*100+'%')});
+bc.addEventListener('pointerleave',()=>{bc.style.transform=''});
+addEventListener('keydown',e=>{if(e.key=='Escape'&&!page.hidden)location.hash='arbeten'});
+function set(l){
+ lang=l;const d=T[l];document.documentElement.lang=l;
+ document.querySelectorAll('[data-t]').forEach(e=>e.textContent=d[e.dataset.t]);
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ $('#cats').innerHTML=d.reim.map((r,k)=>`<a class="btn dk" role="tab" href="#${SLUG[k]}">${r[0]}</a>`).join('');
+ $('#svc').innerHTML=d.svc.map(([h,p],i)=>`<div class="sc gw" style="--c:${['#ff4f8b','#3b5bff','#7c4dff','#ff8a3d','#14b8a6'][i]}"><b>${i+1}</b><h3>${h}</h3><p>${p}</p></div>`).join('');
+ const info=[CONTACT.email,CONTACT.linkedin].filter(Boolean).join(' · ');
+ 
+ $('#abTxt').innerHTML=d.aboutX.map(p=>`<p>${p}</p>`).join('');$('#edu').innerHTML=d.edu.map(([a,b])=>`<div><svg viewBox=\"0 0 24 24\"><path d=\"m2 9 10-5 10 5-10 5z\"/><path d=\"M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6\"/></svg><p style="margin:0"><b>${a}</b><span>${b}</span></p></div>`).join('');
+ $('#absv').innerHTML=d.svc.map(x=>`<span>${x[0]}</span>`).join('');$('#tools').innerHTML=TOOLS.map(([a,n,c])=>`<div class="tool"${c?` style="--tc:${c}"`:''}>${a.startsWith('si:')?`<i class="si si-${a.slice(3)}" aria-hidden="true"></i>`:`<svg class="ti" viewBox="0 0 24 24" aria-hidden="true">${TI[a]}</svg>`}<span>${n}</span></div>`).join('');$('#bcE').innerHTML=CONTACT.email?`<a href="mailto:${CONTACT.email}">${CONTACT.email}</a>`:'–';$('#bcL').textContent=CONTACT.linkedin||'–';
+ renderFan();renderGrid();setCat(ci);
+ try{localStorage.setItem('lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.l)));
+$('#up').onclick=()=>step(-1);$('#dn').onclick=()=>step(1);
+$('#pc').onclick=()=>location.hash=SLUG[(ci+8)%9];$('#nc').onclick=()=>location.hash=SLUG[(ci+1)%9];
+const st=$('#stack');
+st.addEventListener('click',e=>{const f=e.target.closest('.it');if(!f||moved)return;const k=+f.dataset.k;let o=((k-pos)%N+N)%N;if(o>N/2)o-=N;if(o)step(o);else openLB(k);});
+let wt=0,wl=0;st.addEventListener('wheel',e=>{e.preventDefault();const d=e.deltaMode?e.deltaY*40:e.deltaY;
+ if(Math.abs(d)>=60&&!st.classList.contains('drag')){const t=Date.now();if(t-wl<350)return;wl=t;step(d>0?1:-1);return}
+ st.classList.add('drag');pos+=d/200;req();clearTimeout(wt);wt=setTimeout(()=>snap(pos),130)},{passive:false});
+let moved=false,dy0=null,dp0=0,gY=0,gT=0,vel=0,fr=0;const PX=95;
+const req=()=>{if(!fr)fr=requestAnimationFrame(()=>{fr=0;place()})};
+function dStart(y){dy0=y;dp0=pos;gY=y;gT=performance.now();vel=0;moved=false;st.classList.add('drag')}
+function dMove(y){if(dy0==null)return;const t=performance.now(),dt=Math.max(1,t-gT);vel=.8*vel+.2*((gY-y)/dt);gY=y;gT=t;if(Math.abs(y-dy0)>6)moved=true;pos=dp0+(dy0-y)/PX;req()}
+function dEnd(){if(dy0==null)return;dy0=null;cancelAnimationFrame(fr);fr=0;const proj=pos+Math.max(-1.6,Math.min(1.6,vel*260/PX));snap(Math.abs(proj-dp0)<.15?dp0:proj);setTimeout(()=>moved=false,60)}
+st.addEventListener('pointerdown',e=>{if(e.pointerType=='touch')return;dStart(e.clientY)});
+addEventListener('pointermove',e=>{if(e.pointerType!='touch')dMove(e.clientY)});
+addEventListener('pointerup',e=>{if(e.pointerType!='touch')dEnd()});
+st.addEventListener('touchstart',e=>dStart(e.touches[0].clientY),{passive:true});
+st.addEventListener('touchmove',e=>{e.preventDefault();dMove(e.touches[0].clientY)},{passive:false});
+st.addEventListener('touchend',dEnd,{passive:true});st.addEventListener('touchcancel',dEnd,{passive:true});
+st.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();openLB(norm(Math.round(pos)));return}if(e.key=='ArrowDown'||e.key=='ArrowRight'){e.preventDefault();step(1)}if(e.key=='ArrowUp'||e.key=='ArrowLeft'){e.preventDefault();step(-1)}});
+
+let l0='sv';try{l0=localStorage.getItem('lang')||l0}catch(e){}
+set(T[l0]?l0:'sv');onScroll();route();
+
+const rl=[...document.querySelectorAll('.rail a')],secs=rl.map(a=>document.querySelector(a.getAttribute('href')));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=secs.indexOf(e.target);rl.forEach((a,j)=>a.classList.toggle('on',j===i));$('.rail').classList.toggle('dark',['arbeten','projekt','tjanster'].includes(e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>s&&io.observe(s));
+}
+</script>
+</body>
+</html>

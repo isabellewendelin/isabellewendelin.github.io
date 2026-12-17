@@ -30,7 +30,7 @@ h1,h2,h3{font-weight:500;line-height:1.05}
 <body>
 
 <style>
-.hero{position:relative;height:230vh}
+.hero{position:relative;height:230vh;touch-action:pan-y}
 .hs{position:sticky;top:12px;margin:12px;height:calc(100svh - 24px);min-height:620px;border-radius:40px;overflow:hidden;background:#06070c;color:#fff}
 .hbg{position:absolute;left:50%;top:44%;width:min(1100px,90vw);aspect-ratio:1.6;border-radius:50%;transform:translate(-50%,-50%);background:#231c6b;filter:blur(140px);opacity:.32;transition:background-color .9s}
 .hgrid{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;mask-image:radial-gradient(70% 60% at 50% 45%,#000,transparent)}
@@ -661,7 +661,7 @@ const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ease=t=>t<.5?2*t*t:1-(-2*t+2)
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function renderFan(){
  const d=T[lang];
- fan.innerHTML=SLUG.map((sl,k)=>`<button class="fc" data-k="${k}" style="background:${grad(k)}" aria-label="${d.reim[k][0]}"><img src="${COVER[k]}" alt=""><span>${d.reim[k][0]}</span></button>`).join('');
+ fan.innerHTML=SLUG.map((sl,k)=>`<button class="fc" data-k="${k}" style="background:${grad(k)}" aria-label="${d.reim[k][0]}"><img src="${COVER[k]}" alt="" draggable="false"><span>${d.reim[k][0]}</span></button>`).join('');
  layout();
 }
 function layout(){
@@ -688,9 +688,17 @@ const abImg=$('#abImg');
 function onScroll(){const r=hero.getBoundingClientRect(),t=hero.offsetHeight-innerHeight;pT=clamp(-r.top/Math.max(t,1));kick();if(!RM){const q=abImg.parentNode.getBoundingClientRect();if(q.bottom>0&&q.top<innerHeight){const v=clamp((q.top+q.height/2-innerHeight/2)/innerHeight,-1,1);abImg.style.transform=`translateY(${v*-6}%) scale(1.02)`}}}
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',()=>{layout()});
 $('#hp').onclick=()=>{cT=Math.round(cT)-1;kick()};$('#hn').onclick=()=>{cT=Math.round(cT)+1;kick()};
-let fx=null,fm=false;
-fan.addEventListener('pointerdown',e=>{fx=e.clientX;fm=false});
-addEventListener('pointerup',e=>{if(fx==null)return;const dx=e.clientX-fx;fx=null;if(Math.abs(dx)>30){fm=true;cT=Math.round(cT)+(dx<0?1:-1);kick();setTimeout(()=>fm=false,60)}});
+let fx=null,fm=false,fc0=0,fpid=null,lastX=0,lastT=0,hvel=0;
+const spx=()=>Math.min(innerWidth*(innerWidth<600?.27:.165),250);
+hero.addEventListener('pointerdown',e=>{if(e.button||e.target.closest('a,.btn:not(.fc)'))return;fx=e.clientX;fc0=cT;fm=false;fpid=e.pointerId;lastX=e.clientX;lastT=performance.now();hvel=0});
+addEventListener('pointermove',e=>{if(fx==null||e.pointerId!==fpid)return;const dx=e.clientX-fx;if(!fm&&Math.abs(dx)>8){fm=true;try{hero.setPointerCapture(fpid)}catch(_){}}
+ if(fm){const now=performance.now(),dt=Math.max(1,now-lastT);hvel=.8*hvel+.2*((e.clientX-lastX)/dt);lastX=e.clientX;lastT=now;cT=fc0-dx/spx();kick()}});
+const endDrag=e=>{if(fx==null||(e&&e.pointerId!==fpid))return;fx=null;if(fm){cT=Math.round(cT-Math.max(-1.5,Math.min(1.5,hvel*2.2)));kick();setTimeout(()=>fm=false,60)}};
+addEventListener('pointerup',endDrag);addEventListener('pointercancel',endDrag);
+hero.addEventListener('dragstart',e=>e.preventDefault());
+let wT=0;
+hero.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)<=Math.abs(e.deltaY)||Math.abs(e.deltaX)<1)return;e.preventDefault();cT+=e.deltaX/220;kick();clearTimeout(wT);wT=setTimeout(()=>{cT=Math.round(cT);kick()},140)},{passive:false});
+addEventListener('keydown',e=>{if(location.hash.length>1||/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;const r=hero.getBoundingClientRect();if(r.bottom<innerHeight*.4||r.top>innerHeight*.6)return;if(e.key==='ArrowRight'){cT=Math.round(cT)+1;kick()}else if(e.key==='ArrowLeft'){cT=Math.round(cT)-1;kick()}});
 fan.addEventListener('click',e=>{const b=e.target.closest('.fc');if(!b||fm)return;const k=+b.dataset.k,c=cS+(RM?0:Math.max(0,(pS-.5)/.5)*3);let o=((k-c)%9+9)%9;if(o>4.5)o-=9;if(Math.abs(o)<.5)location.hash=SLUG[k];else{cT+=Math.round(o);kick()}});
 /* grid */
 function renderGrid(){

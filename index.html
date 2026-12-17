@@ -307,8 +307,9 @@ footer{padding:26px 0 36px;text-align:center;color:var(--ink2);font-size:15px}
 </style>
 <style>
 .kpage{position:fixed;inset:0;z-index:110;overflow-y:auto;background:#f7f4ff;animation:pin .5s cubic-bezier(.2,.8,.2,1);-webkit-overflow-scrolling:touch}
-.kpage .ktop{position:sticky;top:0;z-index:5;display:flex;align-items:center;padding:10px clamp(14px,3vw,36px);background:rgba(247,244,255,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(123,108,240,.12)}
-.kpage .kback{display:inline-flex;align-items:center;gap:8px;padding:11px 20px 11px 16px;border-radius:999px;font:600 15px Inter,Urbanist,sans-serif;color:#24194f;text-decoration:none;background:rgba(255,255,255,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 24px rgba(40,20,110,.18);transition:transform .2s}
+.kpage .ktop{position:sticky;top:0;z-index:5;height:0}
+.kpage .kback{position:absolute;left:clamp(12px,2.4vw,32px);top:clamp(10px,1.4vw,18px);display:inline-flex;align-items:center;gap:8px;padding:10px 18px 10px 14px;border-radius:999px;font:600 15px Inter,Urbanist,sans-serif;color:#24194f;text-decoration:none;background:rgba(255,255,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 8px 24px rgba(40,20,110,.22);transition:transform .2s}
+@media(max-width:600px){.kpage .kback{padding:8px 14px 8px 11px;font-size:13px;top:8px;left:auto;right:8px}}
 .kpage .kback:hover{transform:translateX(-2px)}
 .kpage .kback svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 </style>

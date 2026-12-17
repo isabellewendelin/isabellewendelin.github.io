@@ -48,11 +48,14 @@
 .kl-note{text-align:center;font-size:13px;color:#9a93bb;margin:22px 0 0}
 
 /* Avslutning */
-.kl-end{margin-top:clamp(72px,9vw,120px);padding:clamp(44px,6vw,80px) clamp(24px,4vw,60px);border-radius:32px;text-align:center;color:#fff;
-  background:radial-gradient(60% 90% at 85% 10%,rgba(255,255,255,.22),transparent 60%),linear-gradient(115deg,var(--kl-p1),var(--kl-p2) 55%,var(--kl-p3));box-shadow:0 30px 60px rgba(123,108,240,.3)}
-.kl-end .kl-h3{margin:0 0 30px;color:#fff}
+.kl-end{width:min(1400px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%);margin-top:clamp(64px,8vw,110px);
+  padding:clamp(26px,3vw,40px) clamp(28px,5vw,72px);border-radius:28px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;
+  background:radial-gradient(60% 140% at 90% 0%,rgba(255,255,255,.22),transparent 60%),linear-gradient(115deg,var(--kl-p1),var(--kl-p2) 55%,var(--kl-p3));box-shadow:0 30px 60px rgba(123,108,240,.3)}
+.kl-end .kl-h3{margin:0;color:#fff;text-align:left;font-size:clamp(30px,3.2vw,46px)}
 .kl-end .kl-h3 em{background:none;color:#fff;-webkit-text-fill-color:#fff}
-.kl-end .kl-btn{background:#fff;color:#5b45d6;box-shadow:0 14px 30px rgba(30,10,90,.25)}
+.kl-end .kl-btn{background:#fff;color:#5b45d6;box-shadow:0 14px 30px rgba(30,10,90,.25);flex:none}
+.kl-js .kl-end.kl-rise{transform:translate(-50%,26px)}.kl-js .kl-end.kl-rise.is-in{transform:translateX(-50%)}
+@media (max-width:700px){.kl-end{flex-direction:column;text-align:center}.kl-end .kl-h3{text-align:center}}
 
 /* In-animation */
 .kl-js .kl-rise{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}

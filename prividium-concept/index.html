@@ -27,7 +27,7 @@ label{font-weight:600}.row{display:flex;gap:10px;flex-wrap:wrap}input{flex:1 1 2
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');let key,X,last,url=[];
 const get=async n=>{const r=await fetch(n+'.bin');if(!r.ok)throw Error('load');return new Uint8Array(await r.arrayBuffer())};
 const open=async n=>{const b=await get(n);return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},key,b.slice(12)))};
-const make=async c=>crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:Uint8Array.from('97f534ca921d414d3db61600c3fb545e'.match(/../g),h=>parseInt(h,16)),iterations:600000},await crypto.subtle.importKey('raw',new TextEncoder().encode(c),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['decrypt']);
+const make=async c=>crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:Uint8Array.from('0b5ad08c61cc83a4ac6708021a4f8099'.match(/../g),h=>parseInt(h,16)),iterations:600000},await crypto.subtle.importKey('raw',new TextEncoder().encode(c),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['decrypt']);
 const js=b=>JSON.parse(new TextDecoder().decode(b));
 const card=x=>`<button class="c" data-k="${x.k}"><img src="${x.img}" alt=""><span><b>${esc(x.n)}</b><small>${esc(x.d)}</small></span></button>`;
 $('f').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('button');b.disabled=true;$('msg').textContent='Opening…';let c=$('code').value.trim().toLowerCase().replace(/[\u2010-\u2015\s]+/g,'-');
